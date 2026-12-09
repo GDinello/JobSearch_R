@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Media Jobs Hamburg</title>
-<meta name="app-version" content="2026-12-09.2">
+<meta name="app-version" content="2026-12-09.3">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
@@ -48,6 +48,10 @@ label.tg input{width:20px;height:20px;accent-color:var(--red)}
 .cat{font-weight:600}.cat::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:currentColor;margin-right:6px}
 .flag{font-weight:600;color:var(--red)}
 .item h3{font:600 19px/1.3 Inter,sans-serif;margin:6px 0 2px}
+.hd{display:flex;gap:10px;align-items:flex-start}.hd>div{flex:1}
+.fav{flex:none;width:44px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--soft);color:var(--mut);font-size:22px;line-height:1;cursor:pointer}
+.fav[aria-pressed=true]{color:#f5b400;border-color:#f5b400}
+.fav:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .item h3 a{color:inherit;text-decoration:none}.item h3 a:hover{text-decoration:underline}
 .org{color:var(--mut);margin:0 0 8px;font-size:15px}
 .sum{margin:0;font-size:15px;max-width:75ch}
@@ -68,7 +72,7 @@ details.dt[open] summary::before{transform:rotate(90deg)}
 <body>
 <header class="band"><div class="wrap">
 <h1>Media jobs in Hamburg &amp; around</h1>
-<p class="sub">Graphic &amp; media design, web &amp; UX, journalism, communication, culture and social jobs. Newest first. Jobs whose application deadline has passed disappear on their own.</p>
+<p class="sub">Graphic &amp; media design, web &amp; UX, journalism, communication, culture and social jobs. Newest first. Jobs whose application deadline has passed disappear on their own. Tap ☆ to save a job: your saved list stays on this phone.</p>
 <div class="meta"><span id="upd">Loading…</span><button class="refresh" id="rf" type="button">Refresh</button></div>
 <div class="stats" id="stats"></div>
 </div></header>
@@ -111,10 +115,12 @@ const ago=n=>n===0?"today":n===1?"yesterday":`${n} days ago`;
 const left=n=>n===0?"closes today":n===1?"closes tomorrow":`closes in ${n} days`;
 const hm=d=>d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
 const DT={approx:"Posted ~",posted:"Posted",seen:"Seen"};
-let data=[],cat="all",store={},last="",checked=null,raw=null;
+let data=[],all=[],cat="all",store={},last="",checked=null,raw=null,favs=new Set();
+try{favs=new Set(JSON.parse(localStorage.getItem("hj-fav")||"[]"))}catch(e){}
+const saveFavs=()=>{try{localStorage.setItem("hj-fav",JSON.stringify([...favs]))}catch(e){}};
 const F=["q","lvl","ctr","de","en","old"];
 try{store=JSON.parse(localStorage.getItem("hj-f")||"{}")}catch(e){}
-if(store.cat&&(store.cat==="all"||CATS[store.cat]))cat=store.cat;
+if(store.cat&&(store.cat==="all"||store.cat==="fav"||CATS[store.cat]))cat=store.cat;
 for(const k of F)if(k in store){const el=$(k);if(el.type==="checkbox")el.checked=!!store[k];else if(k!=="q")el.value=store[k]}
 function card(j){
   const age=-days(j.posted),old=age>42;
@@ -124,8 +130,9 @@ function card(j){
   return `<li class="item${old?" old":""}" id="j-${esc(j.id)}">
   <div class="when"><b>${dateTxt(j.posted)}</b><span>${esc(DT[j.dateType]||"Posted")} · ${ago(age)}</span>${dl!==null?`<span class="dl">Apply by ${dateTxt(j.deadline)} · ${left(dl)}</span>`:""}</div>
   <div><div class="tags"><span class="cat" style="color:var(--c-${esc(j.cat)})">${esc(CATS[j.cat]||j.cat)}</span><span>${esc(LVL[j.level]||"")}</span><span>${esc(j.contract.filter(c=>c!=="unknown").map(c=>CTR[c]).join(", "))}</span><span>${esc(j.place)}</span>${isNew}${eng}</div>
-  <h3><a href="${esc(safeUrl(j.link))}" target="_blank" rel="noopener">${esc(j.title)} ↗</a></h3>
-  <p class="org">${esc(j.org)}</p>
+  <div class="hd"><div><h3><a href="${esc(safeUrl(j.link))}" target="_blank" rel="noopener">${esc(j.title)} ↗</a></h3>
+  <p class="org">${esc(j.org)}</p></div><button class="fav" type="button" data-id="${esc(j.id)}" aria-pressed="${favs.has(j.id)}" aria-label="Save to favourites">${favs.has(j.id)?"★":"☆"}</button></div>
+  ${j.deadline&&days(j.deadline)<0?`<p class="warn">The application deadline has passed.</p>`:""}
   ${j.summary?`<p class="sum">${esc(j.summary)}</p>`:""}
   ${old?`<p class="warn">Posted more than 6 weeks ago: it may already be filled.</p>`:""}
   ${dtab(j)}
@@ -137,19 +144,22 @@ function dtab(j){
 }
 function visible(){
   const q=$("q").value.trim().toLowerCase(),lv=$("lvl").value,ct=$("ctr").value,de=$("de").value,en=$("en").checked,old=$("old").checked;
-  return data.filter(j=>(cat==="all"||j.cat===cat)&&(!lv||j.level===lv)&&(!ct||j.contract.includes(ct))
+  const src=cat==="fav"?all.filter(j=>favs.has(j.id)):data;
+  return src.filter(j=>(cat==="all"||cat==="fav"||j.cat===cat)&&(!lv||j.level===lv)&&(!ct||j.contract.includes(ct))
     &&(!de||(de==="nogerman"?j.german==="no"||j.german==="plus":j.german!=="required"))
     &&(!en||j.english!=="unknown")&&(!old||-days(j.posted)<=42)
     &&(!q||[j.title,j.org,j.place,j.summary].join(" ").toLowerCase().includes(q)));
 }
 function render(){
   const v=visible();
-  $("list").innerHTML=v.length?v.map(card).join(""):`<li class="empty">No jobs match these filters.</li>`;
+  $("list").innerHTML=v.length?v.map(card).join(""):`<li class="empty">${cat==="fav"&&!favs.size?"No saved jobs yet. Tap ☆ on a job to save it here.":"No jobs match these filters."}</li>`;
+  const fc=$("cats").querySelector("[data-c=fav]");if(fc)fc.textContent=`★ Saved (${all.filter(j=>favs.has(j.id)).length})`;
   document.querySelectorAll("#cats .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
   const s={cat};for(const k of F){const el=$(k);s[k]=el.type==="checkbox"?el.checked:el.value}
   try{localStorage.setItem("hj-f",JSON.stringify(s))}catch(e){}
 }
-$("cats").innerHTML=`<button class="chip" data-c="all">All</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("");
+$("cats").innerHTML=`<button class="chip" data-c="all">All</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("")+`<button class="chip" data-c="fav">★ Saved</button>`;
+$("list").addEventListener("click",e=>{const b=e.target.closest(".fav");if(!b)return;const id=b.dataset.id;favs.has(id)?favs.delete(id):favs.add(id);saveFavs();render()});
 $("cats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cat=b.dataset.c;render()}});
 F.forEach(id=>$(id).addEventListener("input",render));
 function showMeta(){
@@ -158,6 +168,7 @@ function showMeta(){
 }
 function apply(j){
   raw=j;
+  all=(j.jobs||[]).slice().sort((a,b)=>b.posted.localeCompare(a.posted));
   data=(j.jobs||[]).filter(x=>!x.deadline||days(x.deadline)>=0).sort((a,b)=>b.posted.localeCompare(a.posted)||a.title.localeCompare(b.title));
   $("stats").innerHTML=`<div class="stat"><b>${data.length}</b><span>open jobs</span></div><div class="stat"><b>${data.filter(x=>-days(x.posted)<=7).length}</b><span>posted this week</span></div><div class="stat hot"><b>${data.filter(x=>x.deadline&&days(x.deadline)<=14).length}</b><span>deadline within 14 days</span></div><div class="stat"><b>${data.filter(x=>x.german!=="required").length}</b><span>German not required or not stated</span></div>`;
   render();
