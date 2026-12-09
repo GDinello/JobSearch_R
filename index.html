@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Media Jobs Hamburg</title>
+<meta name="app-version" content="2026-12-09.1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HH Jobs">
+<meta name="theme-color" content="#12161c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same system as the Open calls app: white ground, deep ink, one signal red; Archivo + Inter.
+   Dates hang large on the left (when the job was posted), deadline in red when there is one. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1216);--ink:light-dark(#12161c,#e9edf2);--mut:light-dark(#5b6470,#9aa4b0);--line:light-dark(#e3e6ea,#262c34);--soft:light-dark(#f4f6f8,#171b21);--red:light-dark(#e0301e,#ff5a47);
+--c-design:light-dark(#2457d6,#6d97ff);--c-web:light-dark(#0b8a78,#35c9b1);--c-journalism:light-dark(#c8550a,#ff9147);--c-comms:light-dark(#b0215a,#f0619a);--c-culture:light-dark(#7a3fc4,#b48cff);--c-social:light-dark(#5f6672,#a9b0bb)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1{font-family:Archivo,Inter,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0;font-size:clamp(32px,5vw,50px)}
+.sub{color:var(--mut);margin:10px 0 0;max-width:70ch}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px;color:var(--mut);font-size:14px}
+.refresh{font:500 14px Inter,sans-serif;min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.stats{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:22px}
+.stat b{display:block;font:700 32px/1 Archivo,sans-serif}.stat span{color:var(--mut);font-size:14px}
+.stat.hot b{color:var(--red)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.refresh:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+input[type=search]{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px}
+select{font:15px Inter,sans-serif;min-height:44px;padding:0 12px;border-radius:22px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+label.tg{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+label.tg input{width:20px;height:20px;accent-color:var(--red)}
+.list{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:8px 28px;padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.item.old{opacity:.72}
+.when b{display:block;font:700 30px/1 Archivo,sans-serif;white-space:nowrap}
+.when span{display:block;color:var(--mut);font-size:14px;margin-top:4px;white-space:nowrap}
+.when .dl{display:block;color:var(--red);font-weight:600;font-size:14px;margin-top:6px;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mut);align-items:center}
+.cat{font-weight:600}.cat::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:currentColor;margin-right:6px}
+.flag{font-weight:600;color:var(--red)}
+.item h3{font:600 19px/1.3 Inter,sans-serif;margin:6px 0 2px}
+.item h3 a{color:inherit;text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.org{color:var(--mut);margin:0 0 8px;font-size:15px}
+.sum{margin:0;font-size:15px;max-width:75ch}
+.warn{margin:10px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--red);font-size:15px}
+.empty{padding:40px 0;color:var(--mut)}
+footer{color:var(--mut);font-size:14px}
+details.dt{margin-top:12px;border:1px solid var(--line);border-radius:10px}
+details.dt summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;list-style:none}
+details.dt summary::-webkit-details-marker{display:none}
+details.dt summary::before{content:"▸";margin-right:8px;transition:transform .15s}
+details.dt[open] summary::before{transform:rotate(90deg)}
+.dtab{width:100%;border-collapse:collapse;font-size:15px}
+.dtab th{text-align:start;vertical-align:top;font-weight:500;color:var(--mut);width:11em;padding:10px 14px;border-top:1px solid var(--line)}
+.dtab td{vertical-align:top;padding:10px 14px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+@media(max-width:600px){.dtab th,.dtab td{display:block;width:auto}.dtab td{border-top:0;padding-top:0}.item{grid-template-columns:1fr}.when b{font-size:26px;display:inline}.when span{display:inline;margin-left:10px}.ctrl{position:static}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Media jobs in Hamburg &amp; around</h1>
+<p class="sub">Graphic &amp; media design, web &amp; UX, journalism, communication, culture and social jobs. Newest first. Jobs whose application deadline has passed disappear on their own.</p>
+<div class="meta"><span id="upd">Loading…</span><button class="refresh" id="rf" type="button">Refresh</button></div>
+<div class="stats" id="stats"></div>
+</div></header>
+<main class="band" style="padding-top:0"><div class="wrap">
+<div class="ctrl">
+<div class="chips" id="cats"></div>
+<input type="search" id="q" placeholder="Search title, employer, place…" aria-label="Search">
+<select id="lvl" aria-label="Experience level">
+<option value="">Any level</option><option value="intern">Internship / student job</option><option value="trainee">Volontariat / traineeship</option><option value="junior">Junior</option><option value="mid">Mid</option><option value="senior">Senior / lead</option><option value="open">Level not stated</option>
+</select>
+<select id="ctr" aria-label="Contract">
+<option value="">Any contract</option><option value="full">Full time</option><option value="part">Part time</option><option value="freelance">Freelance</option><option value="mini">Minijob</option><option value="student">Werkstudent</option><option value="intern">Internship</option><option value="fixed">Fixed term</option>
+</select>
+<select id="de" aria-label="German">
+<option value="">Any German</option><option value="nogerman">No German needed</option><option value="noreq">German not required (or not stated)</option>
+</select>
+<label class="tg"><input type="checkbox" id="en"> English mentioned</label>
+<label class="tg"><input type="checkbox" id="old"> Hide older than 6 weeks</label>
+</div>
+<ul class="list" id="list"><li class="empty">Loading jobs…</li></ul>
+</div></main>
+<footer class="band"><div class="wrap">Collected from StepStone, Stadtkultur Hamburg's job board, KULTweet and employers' own pages. “Posted ~” dates are worked out from “x days ago” on the listing site. Language requirements come from the posting when it states them; a posting written in German usually expects fluent German. Always check the original posting before applying.</div></footer>
+<script>
+{
+const CATS={design:"Graphic & media design",web:"Web, UX & UI",journalism:"Journalism",comms:"Communication & PR",culture:"Culture",social:"Social"};
+const LVL={intern:"Internship / student",trainee:"Volontariat / trainee",junior:"Junior",mid:"Mid",senior:"Senior / lead",open:"Level not stated"};
+const CTR={full:"Full time",part:"Part time",freelance:"Freelance",mini:"Minijob",student:"Werkstudent",intern:"Internship",fixed:"Fixed term",unknown:"Not stated"};
+const DE={required:"Expected",plus:"A plus",no:"Not required",unknown:"Not stated"};
+const EN={required:"Required",plus:"A plus",unknown:"Not stated"};
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const parse=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y,m-1,d)};
+const dayKey=d=>`${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+const t=new Date();const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());const loadDay=dayKey(t);
+const days=s=>Math.round((parse(s)-today)/864e5);
+const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
+const $=id=>document.getElementById(id);
+const dateTxt=s=>{const d=parse(s);return `${d.getDate()} ${MON[d.getMonth()]}`};
+const ago=n=>n===0?"today":n===1?"yesterday":`${n} days ago`;
+const left=n=>n===0?"closes today":n===1?"closes tomorrow":`closes in ${n} days`;
+const hm=d=>d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+const DT={approx:"Posted ~",posted:"Posted",seen:"Seen"};
+let data=[],cat="all",store={},last="",checked=null,raw=null;
+const F=["q","lvl","ctr","de","en","old"];
+try{store=JSON.parse(localStorage.getItem("hj-f")||"{}")}catch(e){}
+if(store.cat&&(store.cat==="all"||CATS[store.cat]))cat=store.cat;
+for(const k of F)if(k in store){const el=$(k);if(el.type==="checkbox")el.checked=!!store[k];else if(k!=="q")el.value=store[k]}
+function card(j){
+  const age=-days(j.posted),old=age>42;
+  const dl=j.deadline?days(j.deadline):null;
+  const isNew=age<=3?`<span class="flag" style="color:var(--c-web)">New</span>`:"";
+  const eng=j.german==="no"||j.german==="plus"?`<span class="flag" style="color:var(--c-design)">English OK</span>`:"";
+  return `<li class="item${old?" old":""}" id="j-${esc(j.id)}">
+  <div class="when"><b>${dateTxt(j.posted)}</b><span>${esc(DT[j.dateType]||"Posted")} · ${ago(age)}</span>${dl!==null?`<span class="dl">Apply by ${dateTxt(j.deadline)} · ${left(dl)}</span>`:""}</div>
+  <div><div class="tags"><span class="cat" style="color:var(--c-${esc(j.cat)})">${esc(CATS[j.cat]||j.cat)}</span><span>${esc(LVL[j.level]||"")}</span><span>${esc(j.contract.filter(c=>c!=="unknown").map(c=>CTR[c]).join(", "))}</span><span>${esc(j.place)}</span>${isNew}${eng}</div>
+  <h3><a href="${esc(safeUrl(j.link))}" target="_blank" rel="noopener">${esc(j.title)} ↗</a></h3>
+  <p class="org">${esc(j.org)}</p>
+  ${j.summary?`<p class="sum">${esc(j.summary)}</p>`:""}
+  ${old?`<p class="warn">Posted more than 6 weeks ago: it may already be filled.</p>`:""}
+  ${dtab(j)}
+  </div></li>`;
+}
+function dtab(j){
+  const rows=[[DT[j.dateType]||"Posted",dateTxt(j.posted)+" "+parse(j.posted).getFullYear()],["Apply by",j.deadline?dateTxt(j.deadline)+" "+parse(j.deadline).getFullYear():"No deadline given"],["Level",LVL[j.level]],["Contract",j.contract.map(c=>CTR[c]).join(", ")],["German",DE[j.german]],["English",EN[j.english]],["Place",j.place],["Found on",j.source],["Original posting",j.link]];
+  return `<details class="dt"><summary>Details</summary><table class="dtab"><tbody>${rows.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${k==="Original posting"?`<a href="${esc(safeUrl(v))}" target="_blank" rel="noopener">${esc(String(v).replace(/^https:\/\/(www\.)?/,"").slice(0,70))}…</a>`:esc(v)}</td></tr>`).join("")}</tbody></table></details>`;
+}
+function visible(){
+  const q=$("q").value.trim().toLowerCase(),lv=$("lvl").value,ct=$("ctr").value,de=$("de").value,en=$("en").checked,old=$("old").checked;
+  return data.filter(j=>(cat==="all"||j.cat===cat)&&(!lv||j.level===lv)&&(!ct||j.contract.includes(ct))
+    &&(!de||(de==="nogerman"?j.german==="no"||j.german==="plus":j.german!=="required"))
+    &&(!en||j.english!=="unknown")&&(!old||-days(j.posted)<=42)
+    &&(!q||[j.title,j.org,j.place,j.summary].join(" ").toLowerCase().includes(q)));
+}
+function render(){
+  const v=visible();
+  $("list").innerHTML=v.length?v.map(card).join(""):`<li class="empty">No jobs match these filters.</li>`;
+  document.querySelectorAll("#cats .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
+  const s={cat};for(const k of F){const el=$(k);s[k]=el.type==="checkbox"?el.checked:el.value}
+  try{localStorage.setItem("hj-f",JSON.stringify(s))}catch(e){}
+}
+$("cats").innerHTML=`<button class="chip" data-c="all">All</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("");
+$("cats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cat=b.dataset.c;render()}});
+F.forEach(id=>$(id).addEventListener("input",render));
+function showMeta(){
+  if(!raw)return;const a=parse(raw.updated);
+  $("upd").textContent=`List updated ${a.getDate()} ${MON[a.getMonth()]} ${a.getFullYear()}`+(checked?` · checked ${hm(checked)}`:"");
+}
+function apply(j){
+  raw=j;
+  data=(j.jobs||[]).filter(x=>!x.deadline||days(x.deadline)>=0).sort((a,b)=>b.posted.localeCompare(a.posted)||a.title.localeCompare(b.title));
+  $("stats").innerHTML=`<div class="stat"><b>${data.length}</b><span>open jobs</span></div><div class="stat"><b>${data.filter(x=>-days(x.posted)<=7).length}</b><span>posted this week</span></div><div class="stat hot"><b>${data.filter(x=>x.deadline&&days(x.deadline)<=14).length}</b><span>deadline within 14 days</span></div><div class="stat"><b>${data.filter(x=>x.german!=="required").length}</b><span>German not required or not stated</span></div>`;
+  render();
+}
+function load(){
+  return fetch("jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(txt=>{
+    checked=new Date();
+    if(txt!==last){last=txt;apply(JSON.parse(txt))}
+    showMeta();
+  }).catch(()=>{if(!last)$("list").innerHTML=`<li class="empty">Can't load the jobs. Check your connection and reopen the app.</li>`;else{showMeta();$("upd").textContent+=" · offline"}});
+}
+const myVer=document.querySelector('meta[name=app-version]').content;
+let busy=false,lastCheck=0;
+async function checkUpdate(force){
+  if(busy||(!force&&Date.now()-lastCheck<20000))return;busy=true;lastCheck=Date.now();
+  try{
+    if(dayKey(new Date())!==loadDay){location.reload();return}
+    try{const h=await (await fetch("./?t="+Date.now(),{cache:"no-store"})).text();const m=h.match(/name="app-version" content="([^"]+)"/);if(m&&m[1]!==myVer){location.reload();return}}catch(e){}
+    await load();
+  }finally{busy=false}
+}
+$("rf").addEventListener("click",()=>checkUpdate(true));
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")checkUpdate()});
+window.addEventListener("pageshow",e=>{if(e.persisted)checkUpdate(true)});
+window.addEventListener("online",()=>checkUpdate(true));
+load();
+if("serviceWorker" in navigator&&location.protocol==="https:"){try{navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{})}catch(e){}}
+}
+</script>
+</body>
+</html>
