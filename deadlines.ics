@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobSearch_R//Media Jobs Hamburg//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hamburg job deadlines
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lag-mitarbeiter-in-f-r-ffentlichkeitsarbeit-19-5@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: Mitarbeiter*in für Öffentlichkeitsarbeit (19\,5 Std.) 
+ (LAG Kinder- und Jugendkultur e.V.)
+DESCRIPTION:PR for the children's and youth culture association. 19.5 h/we
+ ek\, permanent.\nhttps://kinderundjugendkultur.info/site/assets/files/3773
+ /lag_ausschreibung_oa.pdf
+URL:https://kinderundjugendkultur.info/site/assets/files/3773/lag_ausschre
+ ibung_oa.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Mitarbeiter*in für Öffentlichkeitsarbeit (
+ 19\,5 Std.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tonali-leitung-tonali-campus-veranstaltungen@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: Leitung TONALi Campus & Veranstaltungen (TONALi gemeinn
+ ützige GmbH)
+DESCRIPTION:Music education non-profit. Full time\, fixed term.\nhttps://t
+ onali.de/jobs-praktika
+URL:https://tonali.de/jobs-praktika
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Leitung TONALi Campus & Veranstaltungen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elbphilharmonie-assistent-in-personalwesen@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Assistent*in Personalwesen (Elbphilharmonie und Laeiszha
+ lle Betriebsgesellschaft mbH)
+DESCRIPTION:HR assistant at the concert halls. 25 h/week.\nhttps://www.sta
+ dtkultur-hh.de/2026/12/assistentin-personalwesen-bei-der-elbphilharmonie-u
+ nd-laeiszhalle-betriebsgesellschaft-mbh-gesucht-bewerbung-bis-14-12-2026/
+URL:https://www.stadtkultur-hh.de/2026/12/assistentin-personalwesen-bei-de
+ r-elbphilharmonie-und-laeiszhalle-betriebsgesellschaft-mbh-gesucht-bewerbu
+ ng-bis-14-12-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Assistent*in Personalwesen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:magnus-projektassistenz-schulaufkl-rungsprojekt-@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Projektassistenz Schulaufklärungsprojekt „soorum“ (
+ Minijob) (Magnus Hirschfeld Centrum gGmbH)
+DESCRIPTION:School education project on sexual and gender diversity.\nhttp
+ s://mhc-hh.de/karriere/
+URL:https://mhc-hh.de/karriere/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Projektassistenz Schulaufklärungsprojekt 
+ „soorum“ (Minijob)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bucerius-werkstudent-in@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Werkstudent*in (Bucerius Kunst Forum)
+DESCRIPTION:Art exhibition house. 10 h/week\, one year.\nhttps://www.stadt
+ kultur-hh.de/2026/11/werkstudentin-beim-bucerius-kunst-forum-gesucht-bewer
+ bung-bis-15-12-2026/
+URL:https://www.stadtkultur-hh.de/2026/11/werkstudentin-beim-bucerius-kuns
+ t-forum-gesucht-bewerbung-bis-15-12-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Werkstudent*in
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barmbek-basch-koordinator-in@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Koordinator*in (Barmbek°Basch e.V.)
+DESCRIPTION:Neighbourhood culture centre. 25 h/week\, from 1 Feb 2027.\nht
+ tps://www.stadtkultur-hh.de/2026/11/koordinatorin-beim-barmbekbasch-e-v-ge
+ sucht-bewerbung-bis-15-12-2026/
+URL:https://www.stadtkultur-hh.de/2026/11/koordinatorin-beim-barmbekbasch-
+ e-v-gesucht-bewerbung-bis-15-12-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Koordinator*in
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denkmalverein-referent-in-f-r-organisationsmanag@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Referent*in für Organisationsmanagement (Denkmalverein 
+ Hamburg e.V.)
+DESCRIPTION:Heritage association. 20–25 h/week.\nhttps://www.stadtkultur
+ -hh.de/2026/11/referentin-fuer-organisationsmanagement-beim-denkmalverein-
+ hamburg-gesucht-bewerbung-bis-15-12-2026/
+URL:https://www.stadtkultur-hh.de/2026/11/referentin-fuer-organisationsman
+ agement-beim-denkmalverein-hamburg-gesucht-bewerbung-bis-15-12-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Referent*in für Organisationsmanagement
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beh-rde-volontariat-ffentlichkeitsarbeit-und-kom@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Volontariat Öffentlichkeitsarbeit und Kommunikation (Pr
+ essestelle) (Behörde für Stadtentwicklung und Wohnen)
+DESCRIPTION:18-month PR traineeship in the city's housing department press
+  office\, from 1 April 2027. Needs a Master's (media\, communication\, cul
+ ture\, journalism\, social sciences…) and PR internship experience. Pay:
+  50% of TV-L EG 13. Job ID J000044637.\nhttps://www.stepstone.de/stellenan
+ gebote--Volontaerin-bzw-Volontaer-m-w-d-Oeffentlichkeitsarbeit-und-Kommuni
+ kation-Pressestelle-Hamburg-Behoerde-fuer-Stadtentwicklung-und-Wohnen--147
+ 65025-inline.html
+URL:https://www.stepstone.de/stellenangebote--Volontaerin-bzw-Volontaer-m-
+ w-d-Oeffentlichkeitsarbeit-und-Kommunikation-Pressestelle-Hamburg-Behoerde
+ -fuer-Stadtentwicklung-und-Wohnen--14765025-inline.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Volontariat Öffentlichkeitsarbeit und Kommu
+ nikation (Pressestelle)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:technische-pr-volont-r-in@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: PR-Volontär*in (Technische Universität Hamburg)
+DESCRIPTION:PR traineeship at the university. Full time\, fixed term.\nhtt
+ ps://stellenportal.tuhh.de/jobposting/5553f4a7e8ae6da609b30e8ed87c92e7cfbb
+ cb76
+URL:https://stellenportal.tuhh.de/jobposting/5553f4a7e8ae6da609b30e8ed87c9
+ 2e7cfbbcb76
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: PR-Volontär*in
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-gedenkst-tte-studentische-hilfskraft-biblioth@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Studentische Hilfskraft Bibliothek (KZ-Gedenkstätte Neu
+ engamme)
+DESCRIPTION:Memorial library. 16 h/week\, students only.\nhttps://www.kz-g
+ edenkstaette-neuengamme.de/nachrichten/news/studentische-hilfskraft-fuer-d
+ ie-bibliothek-in-der-kz-gedenkstaette-neuengamme/
+URL:https://www.kz-gedenkstaette-neuengamme.de/nachrichten/news/studentisc
+ he-hilfskraft-fuer-die-bibliothek-in-der-kz-gedenkstaette-neuengamme/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Studentische Hilfskraft Bibliothek
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-cherhallen-vermittlung-und-programmarbeit-schw@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Vermittlung und Programmarbeit – Schwerpunkt Digitalko
+ mpetenzen (Bücherhallen Hamburg)
+DESCRIPTION:Public libraries: programmes and digital-skills workshops. Ful
+ l time\, permanent.\nhttps://buecherhallen.softgarden.io/job/68833000/Mita
+ rbeiter-in-m-w-d-im-Bereich-Vermittlung-und-Programmarbeit-%E2%80%93-Schwe
+ rpunkt-Vermittlung-von-Digitalkompetenzen?jobDbPVId=291044430&l=de
+URL:https://buecherhallen.softgarden.io/job/68833000/Mitarbeiter-in-m-w-d-
+ im-Bereich-Vermittlung-und-Programmarbeit-%E2%80%93-Schwerpunkt-Vermittlun
+ g-von-Digitalkompetenzen?jobDbPVId=291044430&l=de
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Vermittlung und Programmarbeit – Schwerpun
+ kt Digitalkompetenzen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-cherhallen-publikumsbetrieb-veranstaltungsarbe@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Publikumsbetrieb – Veranstaltungsarbeit mit Schulklass
+ en (Bücherhallen Hamburg)
+DESCRIPTION:20 h/week\, permanent.\nhttps://buecherhallen.softgarden.io/jo
+ b/68830190/Mitarbeiter-in-m-w-d-im-Publikumsbetrieb-%E2%80%93-Schwerpunkt-
+ Veranstaltungsarbeit-mit-Schulklassen-und-Gruppen?jobDbPVId=291035500&l=de
+URL:https://buecherhallen.softgarden.io/job/68830190/Mitarbeiter-in-m-w-d-
+ im-Publikumsbetrieb-%E2%80%93-Schwerpunkt-Veranstaltungsarbeit-mit-Schulkl
+ assen-und-Gruppen?jobDbPVId=291035500&l=de
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Publikumsbetrieb – Veranstaltungsarbeit mi
+ t Schulklassen
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:internationales-registrar-in-f-r-die-sammlungsar@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Registrar*in für die Sammlungsarbeit (Internationales M
+ aritimes Museum Hamburg)
+DESCRIPTION:Museum collection registrar. 24–32 h/week\, fixed term.\nhtt
+ ps://imm-hamburg.de/stellenangebote/
+URL:https://imm-hamburg.de/stellenangebote/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Registrar*in für die Sammlungsarbeit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kulturhaus-mitarbeiter-in-f-r-ffentlichkeitsarbe@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Mitarbeiter*in für Öffentlichkeitsarbeit (Kulturhaus E
+ idelstedt e.V.)
+DESCRIPTION:PR for a neighbourhood cultural centre. 25 h/week\, permanent\
+ , from 1 Feb 2027.\nhttps://kulturhaus-eidelstedt.de/stellenausschreibung-
+ oeffentlichkeitsarbeit_12-2026/
+URL:https://kulturhaus-eidelstedt.de/stellenausschreibung-oeffentlichkeits
+ arbeit_12-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Mitarbeiter*in für Öffentlichkeitsarbeit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-luth-referent-interne-kommunikation-change-ko@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Referent Interne Kommunikation / Change Kommunikation (E
+ v.-Luth. Kirchenkreis Hamburg-Ost)
+DESCRIPTION:Full time\, fixed term 2 years.\nhttps://kirche-hamburg-ost.dv
+ inci.de/de/p/stellenvermittlunghhwest/jobs/52006/referent-interne-kommunik
+ ation-change-kommunikation-mwd-vollzeit-befristet-fur-2-jahre
+URL:https://kirche-hamburg-ost.dvinci.de/de/p/stellenvermittlunghhwest/job
+ s/52006/referent-interne-kommunikation-change-kommunikation-mwd-vollzeit-b
+ efristet-fur-2-jahre
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Referent Interne Kommunikation / Change Komm
+ unikation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deutsches-ausstattungsassistenz@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Ausstattungsassistenz (Deutsches SchauSpielHaus Hamburg)
+DESCRIPTION:Set and costume design assistant. Full time\, from 16 Aug 2027
+ .\nhttps://www.stadtkultur-hh.de/2026/12/ausstattungsassistenz-beim-deutsc
+ hen-schauspiehaus-gesucht-bis-3-1-2027/
+URL:https://www.stadtkultur-hh.de/2026/12/ausstattungsassistenz-beim-deuts
+ chen-schauspiehaus-gesucht-bis-3-1-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Ausstattungsassistenz
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sasel-haus-mitarbeiter-in-kinder-leseclub-minijo@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Mitarbeiter*in Kinder-Leseclub (Minijob) (Sasel-Haus e.V
+ .)
+DESCRIPTION:Children's reading club\, from 1 Mar 2027.\nhttps://sasel-haus
+ .de/aktuelles/verstaerkung-fuer-kinder-leseclub-ab-1-3-27/
+URL:https://sasel-haus.de/aktuelles/verstaerkung-fuer-kinder-leseclub-ab-1
+ -3-27/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Mitarbeiter*in Kinder-Leseclub (Minijob)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deutsches-werkstudent-in-fundraising-vernetzung@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Werkstudent*in Fundraising & Vernetzung (Deutsches Youth
+  For Understanding Komitee e.V.)
+DESCRIPTION:Student job\, 18–20 h/week\, from 1 or 15 Feb 2027. Youth ex
+ change organisation.\nhttps://www.stadtkultur-hh.de/2026/12/werkstudentin-
+ bei-youth-for-understanding-gesucht-bewerbung-bis-4-1-2027/
+URL:https://www.stadtkultur-hh.de/2026/12/werkstudentin-bei-youth-for-unde
+ rstanding-gesucht-bewerbung-bis-4-1-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Werkstudent*in Fundraising & Vernetzung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:greenpeace-kommunikationsmanager-in-f-r-sozial-k@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Kommunikationsmanager*in für sozial-ökologische Gerech
+ tigkeit (Greenpeace e.V.)
+DESCRIPTION:30 h/week\, fixed term.\nhttps://jobs.greenpeace.de/o/kommunik
+ ationsmanagerin-fur-sozial-okologische-gerechtigkeit
+URL:https://jobs.greenpeace.de/o/kommunikationsmanagerin-fur-sozial-okolog
+ ische-gerechtigkeit
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Kommunikationsmanager*in für sozial-ökolog
+ ische Gerechtigkeit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:alzheimer-projektleitung-hamburger-fachstelle-de@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Projektleitung – Hamburger Fachstelle Demenz (Alzheime
+ r Gesellschaft Hamburg e.V.)
+DESCRIPTION:35 h/week\, fixed term. PDF posting.\nhttps://www.alzheimer-ha
+ mburg.de/media/2026-11-ausschreibung-ref-pl--fachstelle-demenz.pdf
+URL:https://www.alzheimer-hamburg.de/media/2026-11-ausschreibung-ref-pl--f
+ achstelle-demenz.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Projektleitung – Hamburger Fachstelle Deme
+ nz
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ragazza-gesch-ftsf-hrerin-gemeinsame-leitung-30-@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Geschäftsführerin* (gemeinsame Leitung\, 30 Std.) (rag
+ azza e.V.)
+DESCRIPTION:Co-director of a women's support project. 30 h/week. Open to w
+ omen* only.\nhttps://ragazza-hamburg.de/wp-content/uploads/2026/11/Gesch%C
+ 3%A4ftsf%C3%BChrung-Stellenausschreibung-2.pdf
+URL:https://ragazza-hamburg.de/wp-content/uploads/2026/11/Gesch%C3%A4ftsf%
+ C3%BChrung-Stellenausschreibung-2.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Geschäftsführerin* (gemeinsame Leitung\, 3
+ 0 Std.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stiftung-projektmanager-in-fundraising-hamburger@jobsearch-r
+DTSTAMP:20261211T110620Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Projektmanager*in Fundraising\, Hamburger Michel (Stiftu
+ ng St. Michaelis)
+DESCRIPTION:Fundraising for St. Michael's Church foundation. 30 h/week.\nh
+ ttps://st-michaelis.de/engagement/jobs/projektmanagerin-fundraising/
+URL:https://st-michaelis.de/engagement/jobs/projektmanagerin-fundraising/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Projektmanager*in Fundraising\, Hamburger Mi
+ chel
+END:VALARM
+END:VEVENT
+END:VCALENDAR

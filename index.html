@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Media Jobs Hamburg</title>
-<meta name="app-version" content="2026-12-09.3">
+<meta name="app-version" content="2026-12-11.1">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
@@ -57,6 +57,9 @@ label.tg input{width:20px;height:20px;accent-color:var(--red)}
 .sum{margin:0;font-size:15px;max-width:75ch}
 .warn{margin:10px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--red);font-size:15px}
 .empty{padding:40px 0;color:var(--mut)}
+.meta a{color:var(--ink)}
+.news{margin-top:22px;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;background:var(--soft);font-size:15px}
+.news h2{font:700 19px/1.2 Archivo,Inter,sans-serif;margin:0 0 8px}.news ul{margin:4px 0 10px;padding-left:20px}.news a{color:var(--ink)}
 footer{color:var(--mut);font-size:14px}
 details.dt{margin-top:12px;border:1px solid var(--line);border-radius:10px}
 details.dt summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 14px;font-weight:600;font-size:15px;list-style:none}
@@ -75,6 +78,8 @@ details.dt[open] summary::before{transform:rotate(90deg)}
 <p class="sub">Graphic &amp; media design, web &amp; UX, journalism, communication, culture and social jobs. Newest first. Jobs whose application deadline has passed disappear on their own. Tap ☆ to save a job: your saved list stays on this phone.</p>
 <div class="meta"><span id="upd">Loading…</span><button class="refresh" id="rf" type="button">Refresh</button></div>
 <div class="stats" id="stats"></div>
+<p class="meta"><a href="webcal://gdinello.github.io/JobSearch_R/deadlines.ics">📅 Add deadlines to your calendar</a><a href="feed.xml">RSS feed of new jobs</a></p>
+<section class="news" id="news" hidden></section>
 </div></header>
 <main class="band" style="padding-top:0"><div class="wrap">
 <div class="ctrl">
@@ -118,6 +123,24 @@ const DT={approx:"Posted ~",posted:"Posted",seen:"Seen"};
 let data=[],all=[],cat="all",store={},last="",checked=null,raw=null,favs=new Set();
 try{favs=new Set(JSON.parse(localStorage.getItem("hj-fav")||"[]"))}catch(e){}
 const saveFavs=()=>{try{localStorage.setItem("hj-fav",JSON.stringify([...favs]))}catch(e){}};
+let favT={};try{favT=JSON.parse(localStorage.getItem("hj-favt")||"{}")}catch(e){}
+let seen=null;try{const x=localStorage.getItem("hj-seen");if(x)seen=new Set(JSON.parse(x))}catch(e){}
+function news(){
+  // What changed since the last visit: new jobs, saved jobs closing soon, saved jobs that have closed
+  const ids=new Set(data.map(j=>j.id));
+  if(!seen){seen=ids;try{localStorage.setItem("hj-seen",JSON.stringify([...ids]))}catch(e){}return}
+  const fresh=data.filter(j=>!seen.has(j.id));
+  const soon=data.filter(j=>favs.has(j.id)&&j.deadline&&days(j.deadline)<=3);
+  const gone=[...favs].filter(id=>!ids.has(id)||all.find(j=>j.id===id&&j.deadline&&days(j.deadline)<0));
+  const li=j=>`<li><a href="#j-${esc(j.id)}">${esc(j.title)}</a> · ${esc(j.org)}</li>`;
+  let h="";
+  if(fresh.length)h+=`<b>${fresh.length} new job${fresh.length>1?"s":""} since your last visit</b><ul>${fresh.slice(0,8).map(li).join("")}${fresh.length>8?`<li>…and ${fresh.length-8} more (marked New)</li>`:""}</ul>`;
+  if(soon.length)h+=`<b>Saved jobs closing within 3 days</b><ul>${soon.map(j=>`<li><a href="#j-${esc(j.id)}">${esc(j.title)}</a> · apply by ${dateTxt(j.deadline)}</li>`).join("")}</ul>`;
+  if(gone.length)h+=`<b>Saved jobs that have closed</b><ul>${gone.map(id=>{const m=favT[id]||{};return `<li>${esc(m.t||id)}${m.o?" · "+esc(m.o):""}</li>`}).join("")}</ul>`;
+  if(!h)return;
+  $("news").innerHTML=`<h2>Since your last visit</h2>${h}<button class="refresh" id="seenok" type="button">Got it</button>`;$("news").hidden=false;
+  $("seenok").onclick=()=>{seen=ids;try{localStorage.setItem("hj-seen",JSON.stringify([...ids]))}catch(e){}$("news").hidden=true};
+}
 const F=["q","lvl","ctr","de","en","old"];
 try{store=JSON.parse(localStorage.getItem("hj-f")||"{}")}catch(e){}
 if(store.cat&&(store.cat==="all"||store.cat==="fav"||CATS[store.cat]))cat=store.cat;
@@ -159,7 +182,7 @@ function render(){
   try{localStorage.setItem("hj-f",JSON.stringify(s))}catch(e){}
 }
 $("cats").innerHTML=`<button class="chip" data-c="all">All</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("")+`<button class="chip" data-c="fav">★ Saved</button>`;
-$("list").addEventListener("click",e=>{const b=e.target.closest(".fav");if(!b)return;const id=b.dataset.id;favs.has(id)?favs.delete(id):favs.add(id);saveFavs();render()});
+$("list").addEventListener("click",e=>{const b=e.target.closest(".fav");if(!b)return;const id=b.dataset.id;if(favs.has(id)){favs.delete(id);delete favT[id]}else{favs.add(id);const j=all.find(x=>x.id===id);if(j)favT[id]={t:j.title,o:j.org}}saveFavs();try{localStorage.setItem("hj-favt",JSON.stringify(favT))}catch(e){}render()});
 $("cats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cat=b.dataset.c;render()}});
 F.forEach(id=>$(id).addEventListener("input",render));
 function showMeta(){
@@ -171,7 +194,7 @@ function apply(j){
   all=(j.jobs||[]).slice().sort((a,b)=>b.posted.localeCompare(a.posted));
   data=(j.jobs||[]).filter(x=>!x.deadline||days(x.deadline)>=0).sort((a,b)=>b.posted.localeCompare(a.posted)||a.title.localeCompare(b.title));
   $("stats").innerHTML=`<div class="stat"><b>${data.length}</b><span>open jobs</span></div><div class="stat"><b>${data.filter(x=>-days(x.posted)<=7).length}</b><span>posted this week</span></div><div class="stat hot"><b>${data.filter(x=>x.deadline&&days(x.deadline)<=14).length}</b><span>deadline within 14 days</span></div><div class="stat"><b>${data.filter(x=>x.german!=="required").length}</b><span>German not required or not stated</span></div>`;
-  render();
+  render();news();
 }
 function load(){
   return fetch("jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(txt=>{
