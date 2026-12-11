@@ -1,0 +1,34 @@
+# Sends Media Jobs Hamburg alerts to public ntfy topics (no account or secrets needed).
+# - When jobs.json changes on main: new jobs.
+# - Every morning: deadlines in 7 and 1 days, and jobs that closed yesterday.
+name: Notify
+on:
+  push:
+    branches: [main]
+    paths: [jobs.json]
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: notify
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: New jobs
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git show "$BEFORE:jobs.json" > /tmp/old.json 2>/dev/null || echo '{}' > /tmp/old.json
+          python3 tools/notify.py new /tmp/old.json jobs.json
+      - name: Deadlines and closed jobs
+        if: github.event_name != 'push'
+        run: |
+          c=$(git rev-list -1 --before="3 days ago" HEAD -- jobs.json || true)
+          if [ -n "$c" ]; then git show "$c:jobs.json" > /tmp/old.json; else echo '{}' > /tmp/old.json; fi
+          python3 tools/notify.py daily /tmp/old.json jobs.json
