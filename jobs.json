@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1346,28 +1346,6 @@
    "dateType": "approx"
   },
   {
-   "id": "hamburgische-social-media-management-f-r-oper-un",
-   "title": "Social Media Management für Oper und Orchester",
-   "org": "Hamburgische Staatsoper GmbH",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "full",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "plus",
-   "posted": "2026-11-18",
-   "link": "https://www.die-hamburgische-staatsoper.de/files/Externe_Stellenausschreibung_Social_Media_Management_20261118.pdf",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-10",
-   "summary": "State Opera and Philharmonic. Full time, fixed term. PDF posting.",
-   "pay": "NV Bühne contract (theatre agreement); amount not stated"
-  },
-  {
    "id": "kulturhaus-mitarbeiter-in-f-r-ffentlichkeitsarbe",
    "title": "Mitarbeiter*in für Öffentlichkeitsarbeit",
    "org": "Kulturhaus Eidelstedt e.V.",
@@ -1634,28 +1612,6 @@
    "summary": "HR assistant at the concert halls. 25 h/week."
   },
   {
-   "id": "thalia-mitarbeiter-in-vorderhaus-minijob",
-   "title": "Mitarbeiter*in Vorderhaus (Minijob)",
-   "org": "Thalia Theater",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "mini",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-11-30",
-   "link": "https://www.stadtkultur-hh.de/2026/11/mitarbeiterin-im-thalia-theater-gesucht-bewerbung-bis-10-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-10",
-   "summary": "Front of house, 1 Jan – 31 Jul 2027.",
-   "pay": "Minijob: up to €603/month (2026 limit)"
-  },
-  {
    "id": "kz-gedenkst-tte-studentische-hilfskraft-biblioth",
    "title": "Studentische Hilfskraft Bibliothek",
    "org": "KZ-Gedenkstätte Neuengamme",
@@ -1761,28 +1717,6 @@
    "dateType": "seen",
    "deadline": "2027-01-15",
    "summary": "Co-director of a women's support project. 30 h/week. Open to women* only."
-  },
-  {
-   "id": "ossara-projektkoordination-integrative-stadtteil",
-   "title": "Projektkoordination integrative Stadtteilarbeit (Minijob)",
-   "org": "Ossara e.V.",
-   "place": "Hamburg",
-   "cat": "social",
-   "level": "open",
-   "contract": [
-    "mini",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-02",
-   "link": "https://www.stadtkultur-hh.de/2026/12/projektkoordinatorin-beim-ossara-e-v-gesucht-bewerbung-bis-10-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-10",
-   "summary": "10 h/week, all of 2027.",
-   "pay": "Minijob: up to €603/month (2026 limit)"
   },
   {
    "id": "das-projektmanagement-schulprojekte-zur-umweltbi",
@@ -1916,6 +1850,180 @@
    "added": "2026-12-09",
    "dateType": "approx",
    "summary": "Counselling for refugees with disabilities."
+  },
+  {
+   "id": "stiftung-projektmanager-in-fundraising-hamburger",
+   "title": "Projektmanager*in Fundraising, Hamburger Michel",
+   "org": "Stiftung St. Michaelis",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-11",
+   "link": "https://st-michaelis.de/engagement/jobs/projektmanagerin-fundraising/",
+   "source": "KULTweet",
+   "added": "2026-12-11",
+   "dateType": "seen",
+   "deadline": "2027-01-15",
+   "summary": "Fundraising for St. Michael's Church foundation. 30 h/week."
+  },
+  {
+   "id": "deutsches-werkstudent-in-fundraising-vernetzung",
+   "title": "Werkstudent*in Fundraising & Vernetzung",
+   "org": "Deutsches Youth For Understanding Komitee e.V.",
+   "place": "Hamburg",
+   "cat": "social",
+   "level": "intern",
+   "contract": [
+    "student"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-09",
+   "link": "https://www.stadtkultur-hh.de/2026/12/werkstudentin-bei-youth-for-understanding-gesucht-bewerbung-bis-4-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-11",
+   "dateType": "posted",
+   "deadline": "2027-01-04",
+   "summary": "Student job, 18–20 h/week, from 1 or 15 Feb 2027. Youth exchange organisation."
+  },
+  {
+   "id": "cybermobbing-hilfe-referent-in",
+   "title": "Referent:in",
+   "org": "Cybermobbing-Hilfe e.V.",
+   "place": "Hamburg or Schwerte (NRW)",
+   "cat": "social",
+   "level": "open",
+   "contract": [
+    "full",
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-11",
+   "link": "https://www.cybermobbing-hilfe.de/jobs/",
+   "source": "KULTweet",
+   "added": "2026-12-11",
+   "dateType": "seen",
+   "summary": "Non-profit against cyberbullying. Full or part time, no deadline."
+  },
+  {
+   "id": "das-programm-management-als-teamleitung-schulpro",
+   "title": "Programm-Management als Teamleitung – Schulprojekte zur Umweltbildung",
+   "org": "Das macht Schule gGmbH",
+   "place": "Hamburg",
+   "cat": "social",
+   "level": "senior",
+   "contract": [
+    "full"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-11",
+   "link": "https://www.das-macht-schule.net/jobs/programmmanagement/",
+   "source": "KULTweet",
+   "added": "2026-12-11",
+   "dateType": "seen",
+   "summary": "Team lead at an education non-profit. Full time, no deadline."
+  },
+  {
+   "id": "gemeinn-tzige-praktikum-im-p-dagogischen-bereich",
+   "title": "Praktikum im pädagogischen Bereich",
+   "org": "gemeinnützige CLIMB GmbH",
+   "place": "Hamburg",
+   "cat": "social",
+   "level": "intern",
+   "contract": [
+    "intern"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-11",
+   "link": "https://www.kultweet.de/jobs/Hamburg-climb-Praktikum.pdf",
+   "source": "KULTweet",
+   "added": "2026-12-11",
+   "dateType": "seen",
+   "summary": "Internship in education programmes for children. PDF posting."
+  },
+  {
+   "id": "kl-ck-mitarbeiter-in-kiosk-caf-minijob",
+   "title": "Mitarbeiter*in Kiosk / Café (Minijob)",
+   "org": "KL!CK Kindermuseum Hamburg",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "mini"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-02",
+   "link": "https://www.stadtkultur-hh.de/2026/12/mitarbeiterin-kiosk-cafe-im-klck-kindermuseum-gesucht/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-11",
+   "dateType": "posted",
+   "summary": "Children's museum café, start now.",
+   "pay": "Minijob: up to €603/month (2026 limit)"
+  },
+  {
+   "id": "b-rgerhaus-sachbearbeiter-in-vermietung-raummana",
+   "title": "Sachbearbeiter*in Vermietung, Raummanagement und Rechnungswesen",
+   "org": "Bürgerhaus Allermöhe e.V.",
+   "place": "Hamburg-Allermöhe",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-07",
+   "link": "https://www.stadtkultur-hh.de/2026/12/sachbearbeiterin-fuer-vermietung-raummanagement-und-rechnungswesen-beim-buergerhaus-allermoehe-gesucht/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-11",
+   "dateType": "posted",
+   "summary": "Community culture centre admin. 18 h/week, start now."
+  },
+  {
+   "id": "riess-ambiente-de-ki-creative-designer-grafiker-",
+   "title": "KI-Creative Designer / Grafiker Digital & Media",
+   "org": "riess-ambiente.de GmbH",
+   "place": "Nützen (north of Hamburg)",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-26",
+   "link": "https://www.stepstone.de/stellenangebote--KI-Creative-Designer-Grafiker-m-w-d-Digital-Media-Nuetzen-riess-ambiente-de-GmbH--14800031-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-11",
+   "dateType": "approx",
+   "summary": "AI image creation and design for an online furniture shop."
+  },
+  {
+   "id": "brainershub-designer-in",
+   "title": "Designer:in",
+   "org": "BrainersHub GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-26",
+   "link": "https://www.stepstone.de/stellenangebote--Designer-in-Hamburg-BrainersHub-GmbH--12857268-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-11",
+   "dateType": "approx"
   }
  ]
 }
