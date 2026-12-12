@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -2024,6 +2024,179 @@
    "source": "StepStone",
    "added": "2026-12-11",
    "dateType": "approx"
+  },
+  {
+   "id": "elbphilharmonie-kundenberater-in-f-r-die-konzert",
+   "title": "Kundenberater*in für die Konzertkassen",
+   "org": "Elbphilharmonie und Laeiszhalle Betriebsgesellschaft mbH",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "full",
+    "part",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "plus",
+   "posted": "2026-12-10",
+   "link": "https://www.stadtkultur-hh.de/2026/12/kundenberaterin-fuer-die-konzertkassen-bei-der-elbphilharmonie-und-laeiszhalle-gesucht-bewerbung-bis-22-12-2026/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-12",
+   "dateType": "posted",
+   "deadline": "2026-12-22",
+   "summary": "Box office at the concert halls. Full or part time (at least 26 h/week), fixed term one year, from 1 Feb 2027."
+  },
+  {
+   "id": "everii-ui-ux-designer-teambox",
+   "title": "UI / UX Designer TEAMBOX",
+   "org": "everii Group GmbH",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-17",
+   "link": "https://www.stepstone.de/stellenangebote--UI-UX-Designer-TEAMBOX-m-w-d-20359-Hamburg-everii-Group-GmbH--14760193-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "Software for architects and engineers."
+  },
+  {
+   "id": "otto-senior-ux-manager-b2b-user-experience-manag",
+   "title": "Senior UX Manager B2B | User Experience Management",
+   "org": "Otto GmbH & Co. KGaA",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "plus",
+   "english": "required",
+   "posted": "2026-11-13",
+   "link": "https://www.stepstone.de/stellenangebote--Senior-UX-Manager-B2B-User-Experience-Management-w-m-d-Hamburg-Otto-GmbH-Co-KGaA--14550744-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "E-commerce group."
+  },
+  {
+   "id": "l-rssen-ui-ux-designer",
+   "title": "UI/UX Designer",
+   "org": "Lürssen Werft Bremen GmbH & Co. KG",
+   "place": "Hamburg / Bremen / Rendsburg",
+   "cat": "web",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-17",
+   "link": "https://www.stepstone.de/stellenangebote--UI-UX-Designer-m-w-d-Lemwerder-Rendsburg-Bremen-Hamburg-Luerssen-Werft-Bremen-GmbH-Co-KG--14706797-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "Shipyard; several locations."
+  },
+  {
+   "id": "mutabor-senior-designer",
+   "title": "Senior Designer",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "plus",
+   "english": "required",
+   "posted": "2026-11-12",
+   "link": "https://www.stepstone.de/stellenangebote--Senior-Designer-f-m-d-Hamburg-Mutabor-Design-GmbH--14133684-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "Brand design agency."
+  },
+  {
+   "id": "mutabor-creative-director-schwerpunkt-fmcg",
+   "title": "Creative Director – Schwerpunkt FMCG",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "plus",
+   "english": "required",
+   "posted": "2026-11-17",
+   "link": "https://www.stepstone.de/stellenangebote--Creative-Director-Schwerpunkt-FMCG-f-m-d-22767-Hamburg-Mutabor-Design-GmbH--14635732-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "Brand design agency."
+  },
+  {
+   "id": "achtung-pr-berater-in",
+   "title": "PR-Berater*in",
+   "org": "Achtung! GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-10-31",
+   "link": "https://www.stepstone.de/stellenangebote--PR-Beraterin-all-genders-20251-Hamburg-Achtung-GmbH--14626933-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "Communication agency."
+  },
+  {
+   "id": "echolot-berater-f-r-marke-und-kommunikation",
+   "title": "Berater für Marke und Kommunikation",
+   "org": "echolot Communications GmbH",
+   "place": "Hamburg / Stuttgart",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-02",
+   "link": "https://www.stepstone.de/stellenangebote--Berater-m-w-d-fuer-Marke-und-Kommunikation-Hamburg-Stuttgart-echolot-Communications-GmbH--14708041-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx"
+  },
+  {
+   "id": "faktor-berater-in-corporate-communication",
+   "title": "Berater*In Corporate Communication",
+   "org": "Faktor 3 AG",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-10-31",
+   "link": "https://www.stepstone.de/stellenangebote--BeraterIn-Corporate-Communication-m-w-d-Hamburg-Faktor-3-AG--14700180-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-12",
+   "dateType": "approx",
+   "summary": "Communication agency."
   }
  ]
 }
