@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -2197,6 +2197,46 @@
    "added": "2026-12-12",
    "dateType": "approx",
    "summary": "Communication agency."
+  },
+  {
+   "id": "deutsches-berufskraftfahrer-in-lkw-fahrer-in",
+   "title": "Berufskraftfahrer*in / LKW-Fahrer*in",
+   "org": "Deutsches SchauSpielHaus Hamburg",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "full",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-11",
+   "link": "https://www.stadtkultur-hh.de/2026/12/berufskraftfahrerin-lkw-fahrerin-beim-deutschen-schauspielhaus-gesucht-bewerbung-bis-3-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-13",
+   "dateType": "posted",
+   "summary": "Truck driver for the theatre. Full time, fixed term until 31 Jul 2027, start now.",
+   "deadline": "2027-01-03"
+  },
+  {
+   "id": "hello-teilzeit-im-bereich-social-media-managemen",
+   "title": "Teilzeit im Bereich Social Media Management und Marketing",
+   "org": "Hello People GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-10-28",
+   "link": "https://www.stepstone.de/stellenangebote--TEILZEIT-M-W-D-IM-BEREICH-SOCIAL-MEDIA-MANAGEMENT-UND-MARKETING-Hamburg-Hello-People-GmbH--13501923-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-13",
+   "dateType": "approx",
+   "summary": "Part time."
   }
  ]
 }
