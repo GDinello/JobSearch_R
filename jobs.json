@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1366,27 +1366,6 @@
    "summary": "PR for a neighbourhood cultural centre. 25 h/week, permanent, from 1 Feb 2027."
   },
   {
-   "id": "lag-mitarbeiter-in-f-r-ffentlichkeitsarbeit-19-5",
-   "title": "Mitarbeiter*in für Öffentlichkeitsarbeit (19,5 Std.)",
-   "org": "LAG Kinder- und Jugendkultur e.V.",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://kinderundjugendkultur.info/site/assets/files/3773/lag_ausschreibung_oa.pdf",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-13",
-   "summary": "PR for the children's and youth culture association. 19.5 h/week, permanent.",
-   "pay": "€2,019 gross/month for 19.5 h/week, plus annual bonus"
-  },
-  {
    "id": "deutsches-ausstattungsassistenz",
    "title": "Ausstattungsassistenz",
    "org": "Deutsches SchauSpielHaus Hamburg",
@@ -1447,27 +1426,6 @@
    "deadline": "2026-12-18",
    "summary": "20 h/week, permanent.",
    "pay": "TV-AVH EG 9b (Hamburg public-sector scale), plus annual bonus"
-  },
-  {
-   "id": "tonali-leitung-tonali-campus-veranstaltungen",
-   "title": "Leitung TONALi Campus & Veranstaltungen",
-   "org": "TONALi gemeinnützige GmbH",
-   "place": "Hamburg-Eimsbüttel",
-   "cat": "culture",
-   "level": "senior",
-   "contract": [
-    "full",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://tonali.de/jobs-praktika",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-13",
-   "summary": "Music education non-profit. Full time, fixed term."
   },
   {
    "id": "internationales-registrar-in-f-r-die-sammlungsar",
@@ -2237,6 +2195,49 @@
    "added": "2026-12-13",
    "dateType": "approx",
    "summary": "Part time."
+  },
+  {
+   "id": "bergedorf-bille-stiftung-verst-rkung-im-stiftung",
+   "title": "Verstärkung im Stiftungsbüro (mind. 25 Std.)",
+   "org": "Bergedorf-Bille-Stiftung",
+   "place": "Hamburg-Bergedorf",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-14",
+   "link": "https://www.kultweet.de/stelle-oeffnen.php?anzeige=256259",
+   "source": "KULTweet",
+   "added": "2026-12-14",
+   "dateType": "seen",
+   "summary": "Foundation office, at least 25 h/week, fixed term.",
+   "deadline": "2026-12-31"
+  },
+  {
+   "id": "tausche-p-dagogische-leitung-32-38-std",
+   "title": "Pädagogische Leitung (32–38 Std.)",
+   "org": "Tausche Bildung für Wohnen Hamburg e.V.",
+   "place": "Hamburg-Steilshoop",
+   "cat": "social",
+   "level": "senior",
+   "contract": [
+    "full",
+    "part",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-14",
+   "link": "https://www.kultweet.de/stelle-oeffnen.php?anzeige=256250",
+   "source": "KULTweet",
+   "added": "2026-12-14",
+   "dateType": "seen",
+   "summary": "Education project lead, 32–38 h/week, fixed term.",
+   "deadline": "2026-12-15"
   }
  ]
 }

@@ -7,45 +7,8 @@ X-WR-CALNAME:Hamburg job deadlines
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lag-mitarbeiter-in-f-r-ffentlichkeitsarbeit-19-5@jobsearch-r
-DTSTAMP:20261213T053229Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Deadline: Mitarbeiter*in für Öffentlichkeitsarbeit (19\,5 Std.) 
- (LAG Kinder- und Jugendkultur e.V.)
-DESCRIPTION:PR for the children's and youth culture association. 19.5 h/we
- ek\, permanent.\nhttps://kinderundjugendkultur.info/site/assets/files/3773
- /lag_ausschreibung_oa.pdf
-URL:https://kinderundjugendkultur.info/site/assets/files/3773/lag_ausschre
- ibung_oa.pdf
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:Closes in 3 days: Mitarbeiter*in für Öffentlichkeitsarbeit (
- 19\,5 Std.)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tonali-leitung-tonali-campus-veranstaltungen@jobsearch-r
-DTSTAMP:20261213T053229Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Deadline: Leitung TONALi Campus & Veranstaltungen (TONALi gemeinn
- ützige GmbH)
-DESCRIPTION:Music education non-profit. Full time\, fixed term.\nhttps://t
- onali.de/jobs-praktika
-URL:https://tonali.de/jobs-praktika
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:Closes in 3 days: Leitung TONALi Campus & Veranstaltungen
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:elbphilharmonie-assistent-in-personalwesen@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Assistent*in Personalwesen (Elbphilharmonie und Laeiszha
@@ -65,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:magnus-projektassistenz-schulaufkl-rungsprojekt-@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Projektassistenz Schulaufklärungsprojekt „soorum“ (
@@ -83,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bucerius-werkstudent-in@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Werkstudent*in (Bucerius Kunst Forum)
@@ -101,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barmbek-basch-koordinator-in@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Koordinator*in (Barmbek°Basch e.V.)
@@ -119,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:denkmalverein-referent-in-f-r-organisationsmanag@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Referent*in für Organisationsmanagement (Denkmalverein 
@@ -137,8 +100,25 @@ DESCRIPTION:Closes in 3 days: Referent*in für Organisationsmanagement
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:tausche-p-dagogische-leitung-32-38-std@jobsearch-r
+DTSTAMP:20261214T053231Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Pädagogische Leitung (32–38 Std.) (Tausche Bildung f
+ ür Wohnen Hamburg e.V.)
+DESCRIPTION:Education project lead\, 32–38 h/week\, fixed term.\nhttps:/
+ /www.kultweet.de/stelle-oeffnen.php?anzeige=256250
+URL:https://www.kultweet.de/stelle-oeffnen.php?anzeige=256250
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Pädagogische Leitung (32–38 Std.)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:beh-rde-volontariat-ffentlichkeitsarbeit-und-kom@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Volontariat Öffentlichkeitsarbeit und Kommunikation (Pr
@@ -163,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:technische-pr-volont-r-in@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: PR-Volontär*in (Technische Universität Hamburg)
@@ -181,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kz-gedenkst-tte-studentische-hilfskraft-biblioth@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Studentische Hilfskraft Bibliothek (KZ-Gedenkstätte Neu
@@ -200,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-cherhallen-vermittlung-und-programmarbeit-schw@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Vermittlung und Programmarbeit – Schwerpunkt Digitalko
@@ -222,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-cherhallen-publikumsbetrieb-veranstaltungsarbe@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Publikumsbetrieb – Veranstaltungsarbeit mit Schulklass
@@ -243,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:internationales-registrar-in-f-r-die-sammlungsar@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Registrar*in für die Sammlungsarbeit (Internationales M
@@ -260,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elbphilharmonie-kundenberater-in-f-r-die-konzert@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Kundenberater*in für die Konzertkassen (Elbphilharmonie
@@ -281,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kulturhaus-mitarbeiter-in-f-r-ffentlichkeitsarbe@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Mitarbeiter*in für Öffentlichkeitsarbeit (Kulturhaus E
@@ -299,8 +279,26 @@ DESCRIPTION:Closes in 3 days: Mitarbeiter*in für Öffentlichkeitsarbeit
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bergedorf-bille-stiftung-verst-rkung-im-stiftung@jobsearch-r
+DTSTAMP:20261214T053231Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Verstärkung im Stiftungsbüro (mind. 25 Std.) (Bergedor
+ f-Bille-Stiftung)
+DESCRIPTION:Foundation office\, at least 25 h/week\, fixed term.\nhttps://
+ www.kultweet.de/stelle-oeffnen.php?anzeige=256259
+URL:https://www.kultweet.de/stelle-oeffnen.php?anzeige=256259
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Verstärkung im Stiftungsbüro (mind. 25 Std
+ .)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-luth-referent-interne-kommunikation-change-ko@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Referent Interne Kommunikation / Change Kommunikation (E
@@ -321,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutsches-ausstattungsassistenz@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Ausstattungsassistenz (Deutsches SchauSpielHaus Hamburg)
@@ -339,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutsches-berufskraftfahrer-in-lkw-fahrer-in@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Berufskraftfahrer*in / LKW-Fahrer*in (Deutsches SchauSpi
@@ -359,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sasel-haus-mitarbeiter-in-kinder-leseclub-minijo@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Mitarbeiter*in Kinder-Leseclub (Minijob) (Sasel-Haus e.V
@@ -377,7 +375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutsches-werkstudent-in-fundraising-vernetzung@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Werkstudent*in Fundraising & Vernetzung (Deutsches Youth
@@ -396,7 +394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:greenpeace-kommunikationsmanager-in-f-r-sozial-k@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Kommunikationsmanager*in für sozial-ökologische Gerech
@@ -415,7 +413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:alzheimer-projektleitung-hamburger-fachstelle-de@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Projektleitung – Hamburger Fachstelle Demenz (Alzheime
@@ -434,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ragazza-gesch-ftsf-hrerin-gemeinsame-leitung-30-@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Geschäftsführerin* (gemeinsame Leitung\, 30 Std.) (rag
@@ -454,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:stiftung-projektmanager-in-fundraising-hamburger@jobsearch-r
-DTSTAMP:20261213T053229Z
+DTSTAMP:20261214T053231Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Projektmanager*in Fundraising\, Hamburger Michel (Stiftu
