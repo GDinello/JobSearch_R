@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1550,26 +1550,6 @@
    "summary": "Heritage association. 20–25 h/week."
   },
   {
-   "id": "elbphilharmonie-assistent-in-personalwesen",
-   "title": "Assistent*in Personalwesen",
-   "org": "Elbphilharmonie und Laeiszhalle Betriebsgesellschaft mbH",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-04",
-   "link": "https://www.stadtkultur-hh.de/2026/12/assistentin-personalwesen-bei-der-elbphilharmonie-und-laeiszhalle-betriebsgesellschaft-mbh-gesucht-bewerbung-bis-14-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-14",
-   "summary": "HR assistant at the concert halls. 25 h/week."
-  },
-  {
    "id": "kz-gedenkst-tte-studentische-hilfskraft-biblioth",
    "title": "Studentische Hilfskraft Bibliothek",
    "org": "KZ-Gedenkstätte Neuengamme",
@@ -1609,28 +1589,6 @@
    "dateType": "posted",
    "deadline": "2027-01-04",
    "summary": "Children's reading club, from 1 Mar 2027.",
-   "pay": "Minijob: up to €603/month (2026 limit)"
-  },
-  {
-   "id": "magnus-projektassistenz-schulaufkl-rungsprojekt-",
-   "title": "Projektassistenz Schulaufklärungsprojekt „soorum“ (Minijob)",
-   "org": "Magnus Hirschfeld Centrum gGmbH",
-   "place": "Hamburg",
-   "cat": "social",
-   "level": "open",
-   "contract": [
-    "mini",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://mhc-hh.de/karriere/",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-14",
-   "summary": "School education project on sexual and gender diversity.",
    "pay": "Minijob: up to €603/month (2026 limit)"
   },
   {
@@ -1713,44 +1671,6 @@
    "added": "2026-12-09",
    "dateType": "seen",
    "summary": "Head of a youth meeting house. Full time, permanent."
-  },
-  {
-   "id": "f-w-sozialarbeiter-innen-bzw-sozialp-dagog-innen",
-   "title": "Sozialarbeiter/innen bzw. Sozialpädagog/innen für das Winternotprogramm",
-   "org": "F&W – Fördern & Wohnen AöR",
-   "place": "Hamburg",
-   "cat": "social",
-   "level": "open",
-   "contract": [
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-10-05",
-   "link": "https://www.stepstone.de/stellenangebote--Sozialarbeiter-innen-bzw-Sozialpaedagog-innenfuer-das-Winternotprogramm-Hamburg-FW-Foerdern-Wohnen-AoeR--14373239-inline.html",
-   "source": "StepStone",
-   "added": "2026-12-09",
-   "dateType": "approx",
-   "summary": "Winter emergency shelter programme for homeless people. Needs a social work degree."
-  },
-  {
-   "id": "baugenossenschaft-sozialarbeiter-f-r-die-einzelf",
-   "title": "Sozialarbeiter für die Einzelfallhilfe (32 Std./Woche)",
-   "org": "Baugenossenschaft Hamburger Wohnen eG",
-   "place": "Hamburg",
-   "cat": "social",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-10-05",
-   "link": "https://www.stepstone.de/stellenangebote--Sozialarbeiter-w-m-d-fuer-die-Einzelfallhilfe-in-Teilzeit-32-Std-Woche-Hamburg-Baugenossenschaft-Hamburger-Wohnen-eG--14519229-inline.html",
-   "source": "StepStone",
-   "added": "2026-12-09",
-   "dateType": "approx",
-   "summary": "Housing cooperative. Part time."
   },
   {
    "id": "f-r-werkstudierende-sozialarbeit-p-dagogik-stati",
@@ -2238,6 +2158,99 @@
    "dateType": "seen",
    "summary": "Education project lead, 32–38 h/week, fixed term.",
    "deadline": "2026-12-15"
+  },
+  {
+   "id": "oliver-teilzeit-content-creator",
+   "title": "Teilzeit Content Creator",
+   "org": "Oliver Agency – Oliver Marketing",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "unknown",
+   "english": "plus",
+   "posted": "2026-11-16",
+   "link": "https://www.stepstone.de/stellenangebote--Teilzeit-Content-Creator-Hamburg-Germany-Oliver-Agency-Oliver-Marketing--14086166-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-15",
+   "dateType": "approx",
+   "summary": "Part time, in-house content agency."
+  },
+  {
+   "id": "pahnke-pushh-senior-social-media-creative",
+   "title": "PUSHH | Senior Social Media Creative",
+   "org": "Pahnke Group GmbH & Co. KG",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-15",
+   "link": "https://www.stepstone.de/stellenangebote--PUSHH-I-Senior-Social-Media-Creative-all-genders-20357-Hamburg-Pahnke-Group-GmbH-Co-KG--14619704-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-15",
+   "dateType": "approx",
+   "summary": "Agency group."
+  },
+  {
+   "id": "nonfood-ai-content-creator-textil-fashion",
+   "title": "AI-Content-Creator – Textil & Fashion",
+   "org": "NonFood Werbeagentur GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-17",
+   "link": "https://www.stepstone.de/stellenangebote--AI-Content-Creator-m-w-d-Textil-Fashion-Hamburg-NonFood-Werbeagentur-GmbH--14707644-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-15",
+   "dateType": "approx"
+  },
+  {
+   "id": "reproplan-mediengestalter-medientechnologe-werbe",
+   "title": "Mediengestalter, Medientechnologe, Werbetechniker",
+   "org": "reproplan Hamburg GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-14",
+   "link": "https://www.stepstone.de/stellenangebote--Mediengestalter-Medientechnologe-Werbetechniker-m-w-d-Hamburg-reproplan-Hamburg-GmbH--11562794-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-15",
+   "dateType": "approx",
+   "summary": "Print and signage production."
+  },
+  {
+   "id": "superlative-adventure-content-creator",
+   "title": "Adventure Content Creator",
+   "org": "Superlative Adventure Club GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-11-18",
+   "link": "https://www.stepstone.de/stellenangebote--Adventure-Content-Creator-m-w-d-Hamburg-Deutschland-Superlative-Adventure-Club-GmbH--13386847-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-15",
+   "dateType": "approx"
   }
  ]
 }
