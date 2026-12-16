@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Media Jobs Hamburg</title>
-<meta name="app-version" content="2026-12-11.2">
+<meta name="app-version" content="2026-12-16.1">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
@@ -167,17 +167,19 @@ function news(){
   if(soon.length)h+=`<b>Saved jobs closing within 3 days</b><ul>${soon.map(j=>`<li><a href="#j-${esc(j.id)}">${esc(j.title)}</a> · apply by ${dateTxt(j.deadline)}</li>`).join("")}</ul>`;
   if(gone.length)h+=`<b>Saved jobs that have closed</b><ul>${gone.map(id=>{const m=favT[id]||{};return `<li>${esc(m.t||id)}${m.o?" · "+esc(m.o):""}</li>`}).join("")}</ul>`;
   if(!h)return;
-  $("news").innerHTML=`<h2>Since your last visit</h2>${h}<button class="refresh" id="seenok" type="button">Got it</button>`;$("news").hidden=false;
+  $("news").innerHTML=`<h2>Since your last visit</h2>${h}${fresh.length?`<button class="refresh" id="seenew" type="button">Show new jobs</button> `:""}<button class="refresh" id="seenok" type="button">Got it</button>`;$("news").hidden=false;
+  if($("seenew"))$("seenew").onclick=()=>{cat="new";render();$("seenok").click();$("list").scrollIntoView({behavior:"smooth"})};
   $("seenok").onclick=()=>{seen=ids;try{localStorage.setItem("hj-seen",JSON.stringify([...ids]))}catch(e){}$("news").hidden=true};
 }
 const F=["q","lvl","ctr","de","en","old"];
 try{store=JSON.parse(localStorage.getItem("hj-f")||"{}")}catch(e){}
-if(store.cat&&(store.cat==="all"||store.cat==="fav"||CATS[store.cat]))cat=store.cat;
+if(store.cat&&(store.cat==="all"||store.cat==="fav"||store.cat==="new"||CATS[store.cat]))cat=store.cat;
 for(const k of F)if(k in store){const el=$(k);if(el.type==="checkbox")el.checked=!!store[k];else if(k!=="q")el.value=store[k]}
 function card(j){
   const age=-days(j.posted),old=age>42;
   const dl=j.deadline?days(j.deadline):null;
-  const isNew=age<=3?`<span class="flag" style="color:var(--c-web)">New</span>`:"";
+  const addAge=j.added?-days(j.added):age;
+  const isNew=addAge<=3?`<span class="flag" style="color:var(--c-web)">${addAge===0?"Added today":addAge===1?"Added yesterday":`Added ${dateTxt(j.added||j.posted)}`}</span>`:"";
   const eng=j.german==="no"||j.german==="plus"?`<span class="flag" style="color:var(--c-design)">English OK</span>`:"";
   return `<li class="item${old?" old":""}" id="j-${esc(j.id)}">
   <div class="when"><b>${dateTxt(j.posted)}</b><span>${esc(DT[j.dateType]||"Posted")} · ${ago(age)}</span>${dl!==null?`<span class="dl">Apply by ${dateTxt(j.deadline)} · ${left(dl)}</span>`:""}</div>
@@ -196,21 +198,22 @@ function dtab(j){
 }
 function visible(){
   const q=$("q").value.trim().toLowerCase(),lv=$("lvl").value,ct=$("ctr").value,de=$("de").value,en=$("en").checked,old=$("old").checked;
-  const src=cat==="fav"?all.filter(j=>favs.has(j.id)):data;
-  return src.filter(j=>(cat==="all"||cat==="fav"||j.cat===cat)&&(!lv||j.level===lv)&&(!ct||j.contract.includes(ct))
+  // "Recently added": jobs added to the app in the last 7 days, newest addition first
+  const src=cat==="fav"?all.filter(j=>favs.has(j.id)):cat==="new"?data.filter(j=>j.added&&-days(j.added)<=6).sort((a,b)=>b.added.localeCompare(a.added)||b.posted.localeCompare(a.posted)):data;
+  return src.filter(j=>(cat==="all"||cat==="fav"||cat==="new"||j.cat===cat)&&(!lv||j.level===lv)&&(!ct||j.contract.includes(ct))
     &&(!de||(de==="nogerman"?j.german==="no"||j.german==="plus":j.german!=="required"))
     &&(!en||j.english!=="unknown")&&(!old||-days(j.posted)<=42)
     &&(!q||[j.title,j.org,j.place,j.summary].join(" ").toLowerCase().includes(q)));
 }
 function render(){
   const v=visible();
-  $("list").innerHTML=v.length?v.map(card).join(""):`<li class="empty">${cat==="fav"&&!favs.size?"No saved jobs yet. Tap ☆ on a job to save it here.":"No jobs match these filters."}</li>`;
+  $("list").innerHTML=v.length?v.map(card).join(""):`<li class="empty">${cat==="fav"&&!favs.size?"No saved jobs yet. Tap ☆ on a job to save it here.":cat==="new"?"No jobs added in the last 7 days match these filters.":"No jobs match these filters."}</li>`;
   const fc=$("cats").querySelector("[data-c=fav]");if(fc)fc.textContent=`★ Saved (${all.filter(j=>favs.has(j.id)).length})`;
   document.querySelectorAll("#cats .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
   const s={cat};for(const k of F){const el=$(k);s[k]=el.type==="checkbox"?el.checked:el.value}
   try{localStorage.setItem("hj-f",JSON.stringify(s))}catch(e){}
 }
-$("cats").innerHTML=`<button class="chip" data-c="all">All</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("")+`<button class="chip" data-c="fav">★ Saved</button>`;
+$("cats").innerHTML=`<button class="chip" data-c="all">All</button><button class="chip" data-c="new">🆕 Recently added</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("")+`<button class="chip" data-c="fav">★ Saved</button>`;
 $("list").addEventListener("click",e=>{const b=e.target.closest(".fav");if(!b)return;const id=b.dataset.id;if(favs.has(id)){favs.delete(id);delete favT[id]}else{favs.add(id);const j=all.find(x=>x.id===id);if(j)favT[id]={t:j.title,o:j.org}}saveFavs();try{localStorage.setItem("hj-favt",JSON.stringify(favT))}catch(e){}render()});
 $("cats").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cat=b.dataset.c;render()}});
 F.forEach(id=>$(id).addEventListener("input",render));
