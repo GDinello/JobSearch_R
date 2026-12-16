@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Media Jobs Hamburg</title>
-<meta name="app-version" content="2026-12-16.1">
+<meta name="app-version" content="2026-12-16.2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
@@ -107,6 +107,7 @@ dialog.nt::backdrop{background:rgba(0,0,0,.45)}
 </select>
 <label class="tg"><input type="checkbox" id="en"> English mentioned</label>
 <label class="tg"><input type="checkbox" id="old"> Hide older than 6 weeks</label>
+<button class="refresh" id="clr" type="button">✕ Clear all filters</button>
 </div>
 <ul class="list" id="list"><li class="empty">Loading jobs…</li></ul>
 </div></main>
@@ -172,9 +173,9 @@ function news(){
   $("seenok").onclick=()=>{seen=ids;try{localStorage.setItem("hj-seen",JSON.stringify([...ids]))}catch(e){}$("news").hidden=true};
 }
 const F=["q","lvl","ctr","de","en","old"];
-try{store=JSON.parse(localStorage.getItem("hj-f")||"{}")}catch(e){}
-if(store.cat&&(store.cat==="all"||store.cat==="fav"||store.cat==="new"||CATS[store.cat]))cat=store.cat;
-for(const k of F)if(k in store){const el=$(k);if(el.type==="checkbox")el.checked=!!store[k];else if(k!=="q")el.value=store[k]}
+// Every visit starts with all filters cleared (saved jobs are kept)
+try{localStorage.removeItem("hj-f")}catch(e){}
+function clearFilters(){cat="all";for(const k of F){const el=$(k);if(el.type==="checkbox")el.checked=false;else el.value=""}render()}
 function card(j){
   const age=-days(j.posted),old=age>42;
   const dl=j.deadline?days(j.deadline):null;
@@ -210,8 +211,6 @@ function render(){
   $("list").innerHTML=v.length?v.map(card).join(""):`<li class="empty">${cat==="fav"&&!favs.size?"No saved jobs yet. Tap ☆ on a job to save it here.":cat==="new"?"No jobs added in the last 7 days match these filters.":"No jobs match these filters."}</li>`;
   const fc=$("cats").querySelector("[data-c=fav]");if(fc)fc.textContent=`★ Saved (${all.filter(j=>favs.has(j.id)).length})`;
   document.querySelectorAll("#cats .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
-  const s={cat};for(const k of F){const el=$(k);s[k]=el.type==="checkbox"?el.checked:el.value}
-  try{localStorage.setItem("hj-f",JSON.stringify(s))}catch(e){}
 }
 $("cats").innerHTML=`<button class="chip" data-c="all">All</button><button class="chip" data-c="new">🆕 Recently added</button>`+Object.entries(CATS).map(([k,l])=>`<button class="chip" data-c="${k}">${esc(l)}</button>`).join("")+`<button class="chip" data-c="fav">★ Saved</button>`;
 $("list").addEventListener("click",e=>{const b=e.target.closest(".fav");if(!b)return;const id=b.dataset.id;if(favs.has(id)){favs.delete(id);delete favT[id]}else{favs.add(id);const j=all.find(x=>x.id===id);if(j)favT[id]={t:j.title,o:j.org}}saveFavs();try{localStorage.setItem("hj-favt",JSON.stringify(favT))}catch(e){}render()});
@@ -294,6 +293,7 @@ $("nt-test").addEventListener("click",async()=>{try{(await swReady()).active?.po
 [["nt-dls","dlScope"],["nt-exs","exScope"]].forEach(([id,k])=>$(id).addEventListener("change",e=>{nt[k]=e.target.value;syncPrefs()}));
 ntRender();
 $("rf").addEventListener("click",()=>checkUpdate(true));
+$("clr").addEventListener("click",clearFilters);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")checkUpdate()});
 window.addEventListener("pageshow",e=>{if(e.persisted)checkUpdate(true)});
 window.addEventListener("online",()=>checkUpdate(true));
