@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1450,27 +1450,6 @@
    "pay": "Not stated: send your salary expectations"
   },
   {
-   "id": "bucerius-werkstudent-in",
-   "title": "Werkstudent*in",
-   "org": "Bucerius Kunst Forum",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "intern",
-   "contract": [
-    "student",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-11-27",
-   "link": "https://www.stadtkultur-hh.de/2026/11/werkstudentin-beim-bucerius-kunst-forum-gesucht-bewerbung-bis-15-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-15",
-   "summary": "Art exhibition house. 10 h/week, one year."
-  },
-  {
    "id": "task-mitarbeiter-in-im-social-media-bereich",
    "title": "Mitarbeiter*in im Social-Media-Bereich",
    "org": "TASK Schauspielschule",
@@ -1508,46 +1487,6 @@
    "added": "2026-12-09",
    "dateType": "posted",
    "summary": "Press and PR for a band, about 5 h/week, from January 2027."
-  },
-  {
-   "id": "barmbek-basch-koordinator-in",
-   "title": "Koordinator*in",
-   "org": "Barmbek°Basch e.V.",
-   "place": "Hamburg-Barmbek",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-11-30",
-   "link": "https://www.stadtkultur-hh.de/2026/11/koordinatorin-beim-barmbekbasch-e-v-gesucht-bewerbung-bis-15-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-15",
-   "summary": "Neighbourhood culture centre. 25 h/week, from 1 Feb 2027."
-  },
-  {
-   "id": "denkmalverein-referent-in-f-r-organisationsmanag",
-   "title": "Referent*in für Organisationsmanagement",
-   "org": "Denkmalverein Hamburg e.V.",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-11-27",
-   "link": "https://www.stadtkultur-hh.de/2026/11/referentin-fuer-organisationsmanagement-beim-denkmalverein-hamburg-gesucht-bewerbung-bis-15-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-15",
-   "summary": "Heritage association. 20–25 h/week."
   },
   {
    "id": "kz-gedenkst-tte-studentische-hilfskraft-biblioth",
@@ -2138,28 +2077,6 @@
    "deadline": "2026-12-31"
   },
   {
-   "id": "tausche-p-dagogische-leitung-32-38-std",
-   "title": "Pädagogische Leitung (32–38 Std.)",
-   "org": "Tausche Bildung für Wohnen Hamburg e.V.",
-   "place": "Hamburg-Steilshoop",
-   "cat": "social",
-   "level": "senior",
-   "contract": [
-    "full",
-    "part",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-14",
-   "link": "https://www.kultweet.de/stelle-oeffnen.php?anzeige=256250",
-   "source": "KULTweet",
-   "added": "2026-12-14",
-   "dateType": "seen",
-   "summary": "Education project lead, 32–38 h/week, fixed term.",
-   "deadline": "2026-12-15"
-  },
-  {
    "id": "oliver-teilzeit-content-creator",
    "title": "Teilzeit Content Creator",
    "org": "Oliver Agency – Oliver Marketing",
@@ -2251,6 +2168,66 @@
    "source": "StepStone",
    "added": "2026-12-15",
    "dateType": "approx"
+  },
+  {
+   "id": "urbaneo-mitarbeiter-in-f-r-ffentlichkeitsarbeit-",
+   "title": "Mitarbeiter*in für Öffentlichkeitsarbeit & Marketing",
+   "org": "Urbaneo",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-15",
+   "link": "https://www.stadtkultur-hh.de/2026/12/oeffentlichkeitsarbeit-marketing-beim-urbaneo-gesucht-bewerbung-bis-10-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-16",
+   "dateType": "posted",
+   "summary": "PR and marketing, 18 h/week, from March 2027 to 31 Aug 2027.",
+   "deadline": "2027-01-10"
+  },
+  {
+   "id": "allee-service-und-barmitarbeiter-innen",
+   "title": "Service- und Barmitarbeiter*innen",
+   "org": "Allee Theater",
+   "place": "Hamburg-Altona",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-15",
+   "link": "https://www.stadtkultur-hh.de/2026/12/service-und-barmitarbeiterinnen-beim-allee-theater-gesucht-bewerbung-bis-17-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-16",
+   "dateType": "posted",
+   "summary": "Theatre bar and service staff, part time, from mid-January 2027.",
+   "deadline": "2027-01-17"
+  },
+  {
+   "id": "lynx-fachkraft-f-r-veranstaltungstechnik",
+   "title": "Fachkraft für Veranstaltungstechnik",
+   "org": "LYNX Media Systems GmbH",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-14",
+   "link": "https://www.stadtkultur-hh.de/2026/12/fachkraft-fuer-veranstaltungstechnik-beim-lynx-media-systems-gmbh-gesucht/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-16",
+   "dateType": "posted",
+   "summary": "Event technician, 20–30 h/week, from February 2027."
   }
  ]
 }
