@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -957,51 +957,6 @@
    "added": "2026-12-09",
    "dateType": "approx",
    "summary": "Volontariat."
-  },
-  {
-   "id": "beh-rde-volontariat-ffentlichkeitsarbeit-und-kom",
-   "title": "Volontariat Öffentlichkeitsarbeit und Kommunikation (Pressestelle)",
-   "org": "Behörde für Stadtentwicklung und Wohnen",
-   "place": "Hamburg",
-   "cat": "comms",
-   "level": "trainee",
-   "contract": [
-    "full",
-    "part",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-03",
-   "link": "https://www.stepstone.de/stellenangebote--Volontaerin-bzw-Volontaer-m-w-d-Oeffentlichkeitsarbeit-und-Kommunikation-Pressestelle-Hamburg-Behoerde-fuer-Stadtentwicklung-und-Wohnen--14765025-inline.html",
-   "source": "StepStone",
-   "added": "2026-12-09",
-   "dateType": "approx",
-   "deadline": "2026-12-16",
-   "summary": "18-month PR traineeship in the city's housing department press office, from 1 April 2027. Needs a Master's (media, communication, culture, journalism, social sciences…) and PR internship experience. Pay: 50% of TV-L EG 13. Job ID J000044637.",
-   "pay": "50% of TV-L EG 13 (public-sector scale; trainee rate)"
-  },
-  {
-   "id": "technische-pr-volont-r-in",
-   "title": "PR-Volontär*in",
-   "org": "Technische Universität Hamburg",
-   "place": "Hamburg",
-   "cat": "comms",
-   "level": "trainee",
-   "contract": [
-    "full",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://stellenportal.tuhh.de/jobposting/5553f4a7e8ae6da609b30e8ed87c92e7cfbbcb76",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-16",
-   "summary": "PR traineeship at the university. Full time, fixed term.",
-   "pay": "50% of TV-L EG 13 (public-sector scale; trainee rate)"
   },
   {
    "id": "greenpeace-kommunikationsmanager-in-f-r-sozial-k",
@@ -2228,6 +2183,47 @@
    "added": "2026-12-16",
    "dateType": "posted",
    "summary": "Event technician, 20–30 h/week, from February 2027."
+  },
+  {
+   "id": "kampnagel-ausbildung-fachkraft-f-r-veranstaltung",
+   "title": "Ausbildung Fachkraft für Veranstaltungstechnik",
+   "org": "Kampnagel",
+   "place": "Hamburg-Winterhude",
+   "cat": "culture",
+   "level": "intern",
+   "contract": [
+    "full",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stadtkultur-hh.de/2026/12/auszubildender-als-fachkraft-fuer-veranstaltungstechnik-bei-kampnagel-gesucht-bewerbung-bis-7-2-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-17",
+   "dateType": "posted",
+   "summary": "Apprenticeship in event technology at the performing arts centre, full time, from 1 Aug 2027.",
+   "deadline": "2027-02-07"
+  },
+  {
+   "id": "private-freiberufliche-kursleitung-f-r-kinderzei",
+   "title": "Freiberufliche Kursleitung für Kinderzeichenkurse",
+   "org": "Private drawing school (N. Blask)",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "freelance"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stadtkultur-hh.de/2026/12/freiberufliche-kursleitung-fuer-kinderzeichenkurse-gesucht-bewerbung-bis-15-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-17",
+   "dateType": "posted",
+   "summary": "Freelance teacher for children's drawing classes, weekday afternoons, paid per session.",
+   "deadline": "2027-01-15"
   }
  ]
 }
