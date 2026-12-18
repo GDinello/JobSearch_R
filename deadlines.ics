@@ -7,27 +7,8 @@ X-WR-CALNAME:Hamburg job deadlines
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kz-gedenkst-tte-studentische-hilfskraft-biblioth@jobsearch-r
-DTSTAMP:20261217T053150Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Deadline: Studentische Hilfskraft Bibliothek (KZ-Gedenkstätte Neu
- engamme)
-DESCRIPTION:Memorial library. 16 h/week\, students only.\nhttps://www.kz-g
- edenkstaette-neuengamme.de/nachrichten/news/studentische-hilfskraft-fuer-d
- ie-bibliothek-in-der-kz-gedenkstaette-neuengamme/
-URL:https://www.kz-gedenkstaette-neuengamme.de/nachrichten/news/studentisc
- he-hilfskraft-fuer-die-bibliothek-in-der-kz-gedenkstaette-neuengamme/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:Closes in 3 days: Studentische Hilfskraft Bibliothek
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b-cherhallen-vermittlung-und-programmarbeit-schw@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Vermittlung und Programmarbeit – Schwerpunkt Digitalko
@@ -49,7 +30,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-cherhallen-publikumsbetrieb-veranstaltungsarbe@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Publikumsbetrieb – Veranstaltungsarbeit mit Schulklass
@@ -70,7 +51,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:internationales-registrar-in-f-r-die-sammlungsar@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: Registrar*in für die Sammlungsarbeit (Internationales M
@@ -87,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elbphilharmonie-kundenberater-in-f-r-die-konzert@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Kundenberater*in für die Konzertkassen (Elbphilharmonie
@@ -108,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kulturhaus-mitarbeiter-in-f-r-ffentlichkeitsarbe@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Mitarbeiter*in für Öffentlichkeitsarbeit (Kulturhaus E
@@ -127,7 +108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bergedorf-bille-stiftung-verst-rkung-im-stiftung@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Verstärkung im Stiftungsbüro (mind. 25 Std.) (Bergedor
@@ -145,7 +126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-luth-referent-interne-kommunikation-change-ko@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Referent Interne Kommunikation / Change Kommunikation (E
@@ -166,7 +147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutsches-ausstattungsassistenz@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Ausstattungsassistenz (Deutsches SchauSpielHaus Hamburg)
@@ -184,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutsches-berufskraftfahrer-in-lkw-fahrer-in@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: Berufskraftfahrer*in / LKW-Fahrer*in (Deutsches SchauSpi
@@ -203,8 +184,26 @@ DESCRIPTION:Closes in 3 days: Berufskraftfahrer*in / LKW-Fahrer*in
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:deutsches-beleuchter-in@jobsearch-r
+DTSTAMP:20261218T053415Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Beleuchter*in (Deutsches SchauSpielHaus Hamburg)
+DESCRIPTION:Lighting technician\, full-time\, from 15 Feb 2027\, fixed-ter
+ m until 31 Jul 2027.\nhttps://www.stadtkultur-hh.de/2026/12/beleuchterin-b
+ eim-deutschen-schauspielhaus-gesucht-bewerbung-bis-3-1-2027/
+URL:https://www.stadtkultur-hh.de/2026/12/beleuchterin-beim-deutschen-scha
+ uspielhaus-gesucht-bewerbung-bis-3-1-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Beleuchter*in
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sasel-haus-mitarbeiter-in-kinder-leseclub-minijo@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Mitarbeiter*in Kinder-Leseclub (Minijob) (Sasel-Haus e.V
@@ -222,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutsches-werkstudent-in-fundraising-vernetzung@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Werkstudent*in Fundraising & Vernetzung (Deutsches Youth
@@ -241,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:greenpeace-kommunikationsmanager-in-f-r-sozial-k@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Kommunikationsmanager*in für sozial-ökologische Gerech
@@ -260,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:alzheimer-projektleitung-hamburger-fachstelle-de@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Projektleitung – Hamburger Fachstelle Demenz (Alzheime
@@ -279,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urbaneo-mitarbeiter-in-f-r-ffentlichkeitsarbeit-@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Mitarbeiter*in für Öffentlichkeitsarbeit & Marketing (
@@ -299,7 +298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ragazza-gesch-ftsf-hrerin-gemeinsame-leitung-30-@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Geschäftsführerin* (gemeinsame Leitung\, 30 Std.) (rag
@@ -319,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:stiftung-projektmanager-in-fundraising-hamburger@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Projektmanager*in Fundraising\, Hamburger Michel (Stiftu
@@ -337,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:private-freiberufliche-kursleitung-f-r-kinderzei@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Freiberufliche Kursleitung für Kinderzeichenkurse (Priv
@@ -358,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:allee-service-und-barmitarbeiter-innen@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Deadline: Service- und Barmitarbeiter*innen (Allee Theater)
@@ -375,8 +374,26 @@ DESCRIPTION:Closes in 3 days: Service- und Barmitarbeiter*innen
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:kampnagel-geb-udereinigungs-gesell-in@jobsearch-r
+DTSTAMP:20261218T053415Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: Gebäudereinigungs-Gesell*in (Kampnagel)
+DESCRIPTION:Building cleaning specialist at the Kampnagel arts venue\, 39 
+ h/week\, from 1 Apr 2027.\nhttps://www.stadtkultur-hh.de/2026/12/gebaeuder
+ einigungs-gesellin-bei-kampnagel-gesucht-bewerbung-bis-24-1-2027/
+URL:https://www.stadtkultur-hh.de/2026/12/gebaeudereinigungs-gesellin-bei-
+ kampnagel-gesucht-bewerbung-bis-24-1-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Closes in 3 days: Gebäudereinigungs-Gesell*in
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:kampnagel-ausbildung-fachkraft-f-r-veranstaltung@jobsearch-r
-DTSTAMP:20261217T053150Z
+DTSTAMP:20261218T053415Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Deadline: Ausbildung Fachkraft für Veranstaltungstechnik (Kampnag

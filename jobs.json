@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1444,27 +1444,6 @@
    "summary": "Press and PR for a band, about 5 h/week, from January 2027."
   },
   {
-   "id": "kz-gedenkst-tte-studentische-hilfskraft-biblioth",
-   "title": "Studentische Hilfskraft Bibliothek",
-   "org": "KZ-Gedenkstätte Neuengamme",
-   "place": "Hamburg-Neuengamme",
-   "cat": "culture",
-   "level": "intern",
-   "contract": [
-    "student",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://www.kz-gedenkstaette-neuengamme.de/nachrichten/news/studentische-hilfskraft-fuer-die-bibliothek-in-der-kz-gedenkstaette-neuengamme/",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-17",
-   "summary": "Memorial library. 16 h/week, students only."
-  },
-  {
    "id": "sasel-haus-mitarbeiter-in-kinder-leseclub-minijo",
    "title": "Mitarbeiter*in Kinder-Leseclub (Minijob)",
    "org": "Sasel-Haus e.V.",
@@ -2224,6 +2203,191 @@
    "dateType": "posted",
    "summary": "Freelance teacher for children's drawing classes, weekday afternoons, paid per session.",
    "deadline": "2027-01-15"
+  },
+  {
+   "id": "deutsches-beleuchter-in",
+   "title": "Beleuchter*in",
+   "org": "Deutsches SchauSpielHaus Hamburg",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "full",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-03",
+   "summary": "Lighting technician, full-time, from 15 Feb 2027, fixed-term until 31 Jul 2027.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/beleuchterin-beim-deutschen-schauspielhaus-gesucht-bewerbung-bis-3-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-18",
+   "dateType": "posted"
+  },
+  {
+   "id": "kampnagel-geb-udereinigungs-gesell-in",
+   "title": "Gebäudereinigungs-Gesell*in",
+   "org": "Kampnagel",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "full"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-24",
+   "summary": "Building cleaning specialist at the Kampnagel arts venue, 39 h/week, from 1 Apr 2027.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/gebaeudereinigungs-gesellin-bei-kampnagel-gesucht-bewerbung-bis-24-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-18",
+   "dateType": "posted"
+  },
+  {
+   "id": "griffel-grafiker-cutter-m-w-d",
+   "title": "Grafiker, Cutter (m/w/d)",
+   "org": "Griffel & Co GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Grafiker-Cutter-m-w-d-Hamburg-Griffel-Co-GmbH--14914160-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "bfound-creative-designer-m-w-d-visual-design-gen",
+   "title": "Creative Designer (m/w/d) – Visual Design & Generative AI",
+   "org": "BFOUND GmbH",
+   "place": "Hamburg / Boppard",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-15",
+   "link": "https://www.stepstone.de/stellenangebote--Creative-Designer-m-w-d-Visual-Design-Generative-AI-Boppard-Buchholz-bei-Koblenz-Hamburg-BFOUND-GmbH--14908155-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "blume2000-pflichtpraktikant-m-w-d-grafik-produkt",
+   "title": "Pflichtpraktikant (m/w/d) Grafik & Produktion",
+   "org": "BLUME2000 SE",
+   "place": "Norderstedt",
+   "cat": "design",
+   "level": "intern",
+   "contract": [
+    "intern"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Pflichtpraktikant-m-w-d-Grafik-Produktion-Norderstedt-BLUME2000-SE--14911592-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "mutabor-pflichtpraktikum-design-f-m-d",
+   "title": "Pflichtpraktikum - Design (f/m/d)",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "intern",
+   "contract": [
+    "intern"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Pflichtpraktikum-Design-f-m-d-Hamburg-Mutabor-Design-GmbH--14819173-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "mutabor-design-director-schwerpunkt-branding-fmc",
+   "title": "Design Director - Schwerpunkt Branding & FMCG (f/m/d)",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Design-Director-Schwerpunkt-Branding-FMCG-f-m-d-Hamburg-Mutabor-Design-GmbH--14818250-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "mutabor-creative-director-f-m-d-schwerpunkt-bran",
+   "title": "Creative Director (f/m/d) - Schwerpunkt Branding & Packaging, FMCG",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Creative-Director-f-m-d-Schwerpunkt-Branding-Packaging-FMCG-Hamburg-Mutabor-Design-GmbH--14818806-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "justaddsugar-concept-creative-midlevel-w-m-d",
+   "title": "Concept Creative – Midlevel (w/m/d)",
+   "org": "Justaddsugar GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "mid",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-12",
+   "link": "https://www.stepstone.de/stellenangebote--Concept-Creative-Midlevel-w-m-d-22085-Hamburg-Justaddsugar-GmbH--14801506-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "senacor-werkstudent-interne-kommunikation-person",
+   "title": "Werkstudent Interne Kommunikation & Personalmarketing (m/w/d)",
+   "org": "Senacor Technologies AG",
+   "place": "Hamburg (and other cities)",
+   "cat": "comms",
+   "level": "intern",
+   "contract": [
+    "student"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-14",
+   "link": "https://www.stepstone.de/stellenangebote--Werkstudent-Interne-Kommunikation-Personalmarketing-m-w-d-Berlin-Frankfurt-Hamburg-Muenchen-Nuernberg-Senacor-Technologies-AG--14905449-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-18",
+   "dateType": "approx"
   }
  ]
 }
