@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1341,48 +1341,6 @@
    "summary": "Set and costume design assistant. Full time, from 16 Aug 2027."
   },
   {
-   "id": "b-cherhallen-vermittlung-und-programmarbeit-schw",
-   "title": "Vermittlung und Programmarbeit – Schwerpunkt Digitalkompetenzen",
-   "org": "Bücherhallen Hamburg",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "full"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-01",
-   "link": "https://buecherhallen.softgarden.io/job/68833000/Mitarbeiter-in-m-w-d-im-Bereich-Vermittlung-und-Programmarbeit-%E2%80%93-Schwerpunkt-Vermittlung-von-Digitalkompetenzen?jobDbPVId=291044430&l=de",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-18",
-   "summary": "Public libraries: programmes and digital-skills workshops. Full time, permanent.",
-   "pay": "TV-AVH EG 9b (Hamburg public-sector scale)"
-  },
-  {
-   "id": "b-cherhallen-publikumsbetrieb-veranstaltungsarbe",
-   "title": "Publikumsbetrieb – Veranstaltungsarbeit mit Schulklassen",
-   "org": "Bücherhallen Hamburg",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://buecherhallen.softgarden.io/job/68830190/Mitarbeiter-in-m-w-d-im-Publikumsbetrieb-%E2%80%93-Schwerpunkt-Veranstaltungsarbeit-mit-Schulklassen-und-Gruppen?jobDbPVId=291035500&l=de",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-18",
-   "summary": "20 h/week, permanent.",
-   "pay": "TV-AVH EG 9b (Hamburg public-sector scale), plus annual bonus"
-  },
-  {
    "id": "internationales-registrar-in-f-r-die-sammlungsar",
    "title": "Registrar*in für die Sammlungsarbeit",
    "org": "Internationales Maritimes Museum Hamburg",
@@ -2387,6 +2345,229 @@
    "link": "https://www.stepstone.de/stellenangebote--Werkstudent-Interne-Kommunikation-Personalmarketing-m-w-d-Berlin-Frankfurt-Hamburg-Muenchen-Nuernberg-Senacor-Technologies-AG--14905449-inline.html",
    "source": "StepStone",
    "added": "2026-12-18",
+   "dateType": "approx"
+  },
+  {
+   "id": "arbeit-bildungsreferent-in",
+   "title": "Bildungsreferent*in",
+   "org": "Arbeit und Leben Hamburg",
+   "place": "Hamburg",
+   "cat": "social",
+   "level": "open",
+   "contract": [
+    "part",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-24",
+   "summary": "Educational officer, 30 h/week, from 1 Apr 2027, fixed-term until 31 Dec 2027.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/arbeit-und-leben-hamburg-sucht-bildungsreferentin-bewerbung-bis-24-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-19",
+   "dateType": "posted"
+  },
+  {
+   "id": "macc-b-roassistenz",
+   "title": "Büroassistenz",
+   "org": "MACC Management GmbH",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part",
+    "full"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-18",
+   "summary": "Office assistant, part- or full-time, start as soon as possible.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/bueroassistenz-bei-macc-management-gesucht/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-19",
+   "dateType": "posted"
+  },
+  {
+   "id": "kulturinitiative-honorarkraft-f-r-malgruppe",
+   "title": "Honorarkraft für Malgruppe",
+   "org": "Kulturinitiative Jenfeld (Quadriga gGmbH)",
+   "place": "Hamburg-Jenfeld",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "freelance"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-05",
+   "summary": "Freelance leader of a painting group, about 2 h/week on Monday evenings, from January 2027.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/honorarkraft-fuer-malgruppe-fuer-die-kulturinitiative-jenfeld-gesucht-bewerbung-bis-5-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-19",
+   "dateType": "posted"
+  },
+  {
+   "id": "lugert-redakteur-in-f-r-musikp-dagogik-m-w-d",
+   "title": "Redakteur*in für Musikpädagogik (m/w/d)",
+   "org": "Lugert Verlag GmbH & Co. KG",
+   "place": "Hamburg",
+   "cat": "journalism",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-12",
+   "link": "https://www.stepstone.de/stellenangebote--Redakteurin-fuer-Musikpaedagogik-m-w-d-Hamburg-Lugert-Verlag-GmbH-Co-KG--14866696-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "klambt-redakteur-wassersport-print-digital-schwe",
+   "title": "Redakteur Wassersport (Print & Digital) – Schwerpunkt Superyachten (m/w/d)",
+   "org": "Klambt Programmzeitschriften GmbH",
+   "place": "Hamburg",
+   "cat": "journalism",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-12",
+   "link": "https://www.stepstone.de/stellenangebote--Redakteur-Wassersport-Print-Digital-Schwerpunkt-Superyachten-m-w-d-Hamburg-Klambt-Programmzeitschriften-GmbH--14857869-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "klambt-redaktionsvolont-r-wassersport-print-digi",
+   "title": "Redaktionsvolontär Wassersport – Print & Digital (m/w/d)",
+   "org": "Klambt Programmzeitschriften GmbH",
+   "place": "Hamburg",
+   "cat": "journalism",
+   "level": "trainee",
+   "contract": [
+    "fixed"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-05",
+   "link": "https://www.stepstone.de/stellenangebote--Redaktionsvolontaer-Wassersport-Print-Digital-m-w-d-Hamburg-Klambt-Programmzeitschriften-GmbH--14848367-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "faktor-tech-und-it-redakteur-content-creator-m-w",
+   "title": "Tech- und IT-Redakteur / Content Creator (m/w/d)",
+   "org": "Faktor 3 AG",
+   "place": "Hamburg",
+   "cat": "journalism",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Tech-und-IT-Redakteur-Content-Creator-m-w-d-Hamburg-Faktor-3-AG--14817958-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "faktor-redakteur-formatarchitekt-m-w-d",
+   "title": "Redakteur & Formatarchitekt (m/w/d)",
+   "org": "Faktor 3 AG",
+   "place": "Hamburg",
+   "cat": "journalism",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-15",
+   "link": "https://www.stepstone.de/stellenangebote--Redakteur-Formatarchitekt-m-w-d-Hamburg-Faktor-3-AG--14813110-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "norddeutscher-journalistische-volont-r-innen-pro",
+   "title": "Journalistische Volontär*innen – Programmvolontariat beim NDR",
+   "org": "Norddeutscher Rundfunk",
+   "place": "Hamburg / Northern Germany",
+   "cat": "journalism",
+   "level": "trainee",
+   "contract": [
+    "fixed"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-18",
+   "link": "https://www.stepstone.de/stellenangebote--Journalistische-Volontaerinnen-Programmvolontariat-beim-NDR-Niedersachsen-Schleswig-Holstein-Mecklenburg-Vorpommern-Hamburg-Norddeutscher-Rundfunk--14921034-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "adac-social-media-manager-content-creator-w-m-d",
+   "title": "Social Media Manager / Content Creator (w/m/d)",
+   "org": "ADAC Hansa e.V.",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-18",
+   "link": "https://www.stepstone.de/stellenangebote--Social-Media-Manager-Content-Creator-w-m-d-Hamburg-ADAC-Hansa-e-V--14837722-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "stadt-fachkraft-f-r-wirtschaftsf-rderung-und-ffe",
+   "title": "Fachkraft für Wirtschaftsförderung und Öffentlichkeitsarbeit",
+   "org": "Stadt Schenefeld",
+   "place": "Schenefeld",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-12",
+   "link": "https://www.stepstone.de/stellenangebote--Fachkraft-fuer-Wirtschaftsfoerderung-und-Oeffentlichkeitsarbeit-Schenefeld-Stadt-Schenefeld--14857160-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "hamburg-projektmanager-in-content-all-genders",
+   "title": "Projektmanager:in Content (all genders)",
+   "org": "Hamburg Marketing GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-18",
+   "link": "https://www.stepstone.de/stellenangebote--Projektmanager-in-Content-all-genders-Hamburg-Hamburg-Marketing-GmbH--14842241-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-19",
    "dateType": "approx"
   }
  ]
