@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1341,28 +1341,6 @@
    "summary": "Set and costume design assistant. Full time, from 16 Aug 2027."
   },
   {
-   "id": "internationales-registrar-in-f-r-die-sammlungsar",
-   "title": "Registrar*in für die Sammlungsarbeit",
-   "org": "Internationales Maritimes Museum Hamburg",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-09",
-   "link": "https://imm-hamburg.de/stellenangebote/",
-   "source": "KULTweet",
-   "added": "2026-12-09",
-   "dateType": "seen",
-   "deadline": "2026-12-20",
-   "summary": "Museum collection registrar. 24–32 h/week, fixed term.",
-   "pay": "Not stated: send your salary expectations"
-  },
-  {
    "id": "task-mitarbeiter-in-im-social-media-bereich",
    "title": "Mitarbeiter*in im Social-Media-Bereich",
    "org": "TASK Schauspielschule",
@@ -1521,44 +1499,6 @@
    "added": "2026-12-09",
    "dateType": "approx",
    "summary": "Student job in youth residential groups."
-  },
-  {
-   "id": "voll-erzieher-offene-jugendarbeit-mit-schwerpunk",
-   "title": "Erzieher offene Jugendarbeit mit Schwerpunkt Skaten",
-   "org": "Voll in Bewegung e.V.",
-   "place": "Hamburg",
-   "cat": "social",
-   "level": "open",
-   "contract": [
-    "unknown"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-10-12",
-   "link": "https://www.stepstone.de/stellenangebote--Erzieher-offene-Jugendarbeit-m-w-d-mit-dem-Schwerpunkt-Skaten-Hamburg-Voll-in-Bewegung-e-V--11313767-inline.html",
-   "source": "StepStone",
-   "added": "2026-12-09",
-   "dateType": "approx",
-   "summary": "Open youth work around skateboarding."
-  },
-  {
-   "id": "f-w-sozialarbeiter-in-als-teilhabemanager-in-ber",
-   "title": "Sozialarbeiter:in als Teilhabemanager:in – Beratungsstelle für Geflüchtete mit Behinderung",
-   "org": "F&W – Fördern & Wohnen AöR",
-   "place": "Hamburg",
-   "cat": "social",
-   "level": "open",
-   "contract": [
-    "unknown"
-   ],
-   "german": "required",
-   "english": "plus",
-   "posted": "2026-10-12",
-   "link": "https://www.stepstone.de/stellenangebote--Sozialarbeiter-in-als-Teilhabemanager-in-fuer-die-unternehmensinterne-Beratungsstelle-fuer-Gefluechtete-mit-Behinderung-und-chronischer-Erkrankung-Hamburg-FW-Foerdern-Wohnen-AoeR--14537421-inline.html",
-   "source": "StepStone",
-   "added": "2026-12-09",
-   "dateType": "approx",
-   "summary": "Counselling for refugees with disabilities."
   },
   {
    "id": "stiftung-projektmanager-in-fundraising-hamburger",
@@ -1733,28 +1673,6 @@
    "source": "StepStone",
    "added": "2026-12-11",
    "dateType": "approx"
-  },
-  {
-   "id": "elbphilharmonie-kundenberater-in-f-r-die-konzert",
-   "title": "Kundenberater*in für die Konzertkassen",
-   "org": "Elbphilharmonie und Laeiszhalle Betriebsgesellschaft mbH",
-   "place": "Hamburg",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "full",
-    "part",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "plus",
-   "posted": "2026-12-10",
-   "link": "https://www.stadtkultur-hh.de/2026/12/kundenberaterin-fuer-die-konzertkassen-bei-der-elbphilharmonie-und-laeiszhalle-gesucht-bewerbung-bis-22-12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-12",
-   "dateType": "posted",
-   "deadline": "2026-12-22",
-   "summary": "Box office at the concert halls. Full or part time (at least 26 h/week), fixed term one year, from 1 Feb 2027."
   },
   {
    "id": "everii-ui-ux-designer-teambox",
@@ -2568,6 +2486,174 @@
    "link": "https://www.stepstone.de/stellenangebote--Projektmanager-in-Content-all-genders-Hamburg-Hamburg-Marketing-GmbH--14842241-inline.html",
    "source": "StepStone",
    "added": "2026-12-19",
+   "dateType": "approx"
+  },
+  {
+   "id": "hamburgmusik-teamassistenz",
+   "title": "Teamassistenz",
+   "org": "HamburgMusik gGmbH",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part",
+    "fixed"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-07",
+   "summary": "Team assistant at the company behind Elbphilharmonie and Laeiszhalle, 30 h/week, fixed-term for 2 years.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/teamassistenz-bei-der-hamburgmusik-ggmbh-gesucht-bewerbung-bis-7-1-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-23",
+   "dateType": "posted"
+  },
+  {
+   "id": "kultur-mitarbeiter-in-f-r-ehrenamtskoordination",
+   "title": "Mitarbeiter*in für Ehrenamtskoordination und Museumspädagogik",
+   "org": "Kultur- & Geschichtskontor",
+   "place": "Hamburg-Bergedorf",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-12",
+   "summary": "Volunteer coordination and museum education, 30 h/week, from 15 Mar 2027.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/mitarbeiterin-fuer-ehrenamtskoordination-und-museumspaedagogik-im-kultur-und-geschichtskontor-gesucht-bewerbung-bis-12-01-2027/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-23",
+   "dateType": "posted"
+  },
+  {
+   "id": "ohnsorg-theater-maskenbildner-in",
+   "title": "Maskenbildner*in",
+   "org": "Ohnsorg-Theater",
+   "place": "Hamburg",
+   "cat": "culture",
+   "level": "open",
+   "contract": [
+    "part"
+   ],
+   "german": "required",
+   "english": "unknown",
+   "posted": "2026-12-22",
+   "summary": "Make-up artist, 25 h/week, from 1 Sep 2027.",
+   "link": "https://www.stadtkultur-hh.de/2026/12/maskenbildnerin-im-ohnsorg-theater-gesucht/",
+   "source": "Stadtkultur Hamburg",
+   "added": "2026-12-23",
+   "dateType": "posted"
+  },
+  {
+   "id": "everii-ui-ux-designer-untermstrich-m-w-d",
+   "title": "UI / UX Designer untermStrich (m/w/d)",
+   "org": "everii Group GmbH",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--UI-UX-Designer-untermStrich-m-w-d-Hamburg-20359-Hamburg-everii-Group-GmbH--14796992-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-23",
+   "dateType": "approx"
+  },
+  {
+   "id": "implico-lead-product-design-m-w-d",
+   "title": "Lead Product Design (m/w/d)",
+   "org": "implico GmbH",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-09",
+   "link": "https://www.stepstone.de/stellenangebote--Lead-Product-Design-m-w-d-22301-Hamburg-implico-GmbH--14784640-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-23",
+   "dateType": "approx"
+  },
+  {
+   "id": "whow-concept-ui-artist-m-w-d",
+   "title": "Concept & UI Artist (m/w/d)",
+   "org": "Whow Games GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-17",
+   "link": "https://www.stepstone.de/stellenangebote--Concept-UI-Artist-m-w-d-Hamburg-Whow-Games-GmbH--14831533-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-23",
+   "dateType": "approx"
+  },
+  {
+   "id": "mutabor-senior-brand-designer-f-m-d-schwerpunkt",
+   "title": "Senior Brand Designer (f/m/d) - Schwerpunkt FMCG",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "senior",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Senior-Brand-Designer-f-m-d-Schwerpunkt-FMCG-Hamburg-Mutabor-Design-GmbH--14819459-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-23",
+   "dateType": "approx"
+  },
+  {
+   "id": "mutabor-pflichtpraktikum-copywriting-und-konzept",
+   "title": "Pflichtpraktikum - Copywriting und Konzeption (f/m/d)",
+   "org": "Mutabor Design GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "intern",
+   "contract": [
+    "intern"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-16",
+   "link": "https://www.stepstone.de/stellenangebote--Pflichtpraktikum-Copywriting-und-Konzeption-f-m-d-Hamburg-Mutabor-Design-GmbH--14818499-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-23",
+   "dateType": "approx"
+  },
+  {
+   "id": "insign-media-mediengestalter-in-print-digital",
+   "title": "Mediengestalter:in – Print & Digital",
+   "org": "insign-media GmbH",
+   "place": "Kaltenkirchen",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-03",
+   "link": "https://www.stepstone.de/stellenangebote--Mediengestalter-in-Print-Digital-24568-Kaltenkirchen-insign-media-GmbH--14810652-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-23",
    "dateType": "approx"
   }
  ]
