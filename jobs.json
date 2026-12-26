@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -2654,6 +2654,96 @@
    "link": "https://www.stepstone.de/stellenangebote--Mediengestalter-in-Print-Digital-24568-Kaltenkirchen-insign-media-GmbH--14810652-inline.html",
    "source": "StepStone",
    "added": "2026-12-23",
+   "dateType": "approx"
+  },
+  {
+   "id": "seaside-webentwickler-m-w-d-schwerpunkt-webdesig",
+   "title": "Webentwickler (m/w/d) Schwerpunkt Webdesign und CMS",
+   "org": "Seaside Collection",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-20",
+   "link": "https://www.stepstone.de/stellenangebote--Webentwickler-m-w-d-Schwerpunkt-Webdesign-und-CMS-Hamburg-Seaside-Collection--14774355-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-26",
+   "dateType": "approx"
+  },
+  {
+   "id": "schokoladenseite-net-webdesigner-in-frontend-dev",
+   "title": "Webdesigner:in / Frontend-Developer:in (m/w/d)",
+   "org": "SCHOKOLADENSEITE.net Visuelle Kommunikation GmbH",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-19",
+   "link": "https://www.stepstone.de/stellenangebote--Webdesigner-in-Frontend-Developer-in-m-w-d-Hamburg-SCHOKOLADENSEITE-net-Visuelle-Kommunikation-GmbH--14807700-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-26",
+   "dateType": "approx"
+  },
+  {
+   "id": "medienwerft-react-entwickler-m-w-d",
+   "title": "React Entwickler (m/w/d)",
+   "org": "Medienwerft, Agentur für digitale Medien und Kommunikation GmbH",
+   "place": "Hamburg",
+   "cat": "web",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-19",
+   "link": "https://www.stepstone.de/stellenangebote--React-Entwickler-m-w-d-Hamburg-Medienwerft-Agentur-fuer-digitale-Medien-und-Kommunikation-GmbH--14807511-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-26",
+   "dateType": "approx"
+  },
+  {
+   "id": "wilkenwerk-content-creator-social-media-manager",
+   "title": "Content Creator & Social Media Manager (m/w/d)",
+   "org": "Wilkenwerk GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-24",
+   "link": "https://www.stepstone.de/stellenangebote--Content-Creator-Social-Media-Manager-m-w-d-Hamburg-Wilkenwerk-GmbH--14896632-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-26",
+   "dateType": "approx"
+  },
+  {
+   "id": "hacienda-social-media-content-creator-m-w-d",
+   "title": "Social Media Content Creator (m/w/d)",
+   "org": "Hacienda San Nicolàs GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-21",
+   "link": "https://www.stepstone.de/stellenangebote--Social-Media-Content-Creator-m-w-d-Hamburg-Hacienda-San-Nicolàs-GmbH--14720329-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-26",
    "dateType": "approx"
   }
  ]
