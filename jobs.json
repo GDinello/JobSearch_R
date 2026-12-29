@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -2725,6 +2725,168 @@
    "link": "https://www.stepstone.de/stellenangebote--Social-Media-Content-Creator-m-w-d-Hamburg-Hacienda-San-Nicolàs-GmbH--14720329-inline.html",
    "source": "StepStone",
    "added": "2026-12-26",
+   "dateType": "approx"
+  },
+  {
+   "id": "g-mediengestalter-m-w-d",
+   "title": "Mediengestalter (m/w/d)",
+   "org": "G. Pohl-Boskamp GmbH & Co. KG",
+   "place": "Hohenlockstedt",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-23",
+   "link": "https://www.stepstone.de/stellenangebote--Mediengestalter-m-w-d-Hohenlockstedt-Grossraum-Hamburg-G-Pohl-Boskamp-GmbH-Co-KG--14928866-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "tchibo-praktikum-grafik-design-pos-print-m-w-d",
+   "title": "Praktikum Grafik Design PoS Print (m/w/d)",
+   "org": "TCHIBO GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "intern",
+   "contract": [
+    "intern"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-29",
+   "link": "https://www.stepstone.de/stellenangebote--Praktikum-Grafik-Design-PoS-Print-m-w-d-Hamburg-TCHIBO-GmbH--14938245-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "nonfood-bildbearbeiter-m-w-d-schwerpunkt-retusch",
+   "title": "Bildbearbeiter (m/w/d) – Schwerpunkt Retusche und Lithographie",
+   "org": "NonFood Werbeagentur GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-22",
+   "link": "https://www.stepstone.de/stellenangebote--Bildbearbeiter-m-w-d-Schwerpunkt-Retusche-und-Lithographie-Hamburg-NonFood-Werbeagentur-GmbH--14925593-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "tkms-creative-brand-manager-m-w-d",
+   "title": "Creative Brand Manager (m/w/d)",
+   "org": "TKMS GmbH",
+   "place": "Hamburg / Kiel",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-23",
+   "link": "https://www.stepstone.de/stellenangebote--Creative-Brand-Manager-m-w-d-Kiel-Hamburg-TKMS-GmbH--14928459-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "eleqtron-werkstudent-content-creation-design-m-w",
+   "title": "Werkstudent Content Creation & Design (m/w/d)",
+   "org": "eleQtron GmbH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "intern",
+   "contract": [
+    "student"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-25",
+   "link": "https://www.stepstone.de/stellenangebote--Werkstudent-Content-Creation-Design-m-w-d-Hamburg-eleQtron-GmbH--14860702-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "vis-production-manager-at-visual-art",
+   "title": "Production Manager at Visual Art",
+   "org": "VIS VISUAL ART GERMANY GMBH",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-27",
+   "link": "https://www.stepstone.de/stellenangebote--Production-Manager-at-Visual-Art-22761-Hamburg-VIS-VISUAL-ART-GERMANY-GMBH--14899618-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "iu-dozent-mediendesign-digitale-komposition-m-w",
+   "title": "Dozent Mediendesign Digitale Komposition (m/w/d)",
+   "org": "IU Internationale Hochschule",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-23",
+   "link": "https://www.stepstone.de/stellenangebote--Dozent-Mediendesign-Digitale-Komposition-m-w-d-Hamburg-IU-Internationale-Hochschule--14930824-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "iu-dozent-mediendesign-interaktionsgestaltung-m",
+   "title": "Dozent Mediendesign Interaktionsgestaltung (m/w/d)",
+   "org": "IU Internationale Hochschule",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-23",
+   "link": "https://www.stepstone.de/stellenangebote--Dozent-Mediendesign-Interaktionsgestaltung-m-w-d-Hamburg-IU-Internationale-Hochschule--14930826-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "iu-dozent-mediendesign-digital-design-m-w-d",
+   "title": "Dozent Mediendesign Digital Design (m/w/d)",
+   "org": "IU Internationale Hochschule",
+   "place": "Hamburg",
+   "cat": "design",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-23",
+   "link": "https://www.stepstone.de/stellenangebote--Dozent-Mediendesign-Digital-Design-m-w-d-Hamburg-IU-Internationale-Hochschule--14930791-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-29",
    "dateType": "approx"
   }
  ]
