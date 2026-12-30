@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -2887,6 +2887,60 @@
    "link": "https://www.stepstone.de/stellenangebote--Dozent-Mediendesign-Digital-Design-m-w-d-Hamburg-IU-Internationale-Hochschule--14930791-inline.html",
    "source": "StepStone",
    "added": "2026-12-29",
+   "dateType": "approx"
+  },
+  {
+   "id": "gute-social-media-pr-manager-m-w-d",
+   "title": "Social Media & PR Manager (m/w/d)",
+   "org": "Gute Leude Fabrik GmbH & Co. KG",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-29",
+   "link": "https://www.stepstone.de/stellenangebote--Social-Media-PR-Manager-m-w-d-Hamburg-Gute-Leude-Fabrik-GmbH-Co-KG--14928731-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-30",
+   "dateType": "approx"
+  },
+  {
+   "id": "insign-media-content-creator-social-media-manage",
+   "title": "Content Creator & Social Media Manager (m/w/d)",
+   "org": "insign-media GmbH",
+   "place": "Kaltenkirchen",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-30",
+   "link": "https://www.stepstone.de/stellenangebote--Content-Creator-Social-Media-Manager-m-w-d-24568-Kaltenkirchen-insign-media-GmbH--14811675-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-30",
+   "dateType": "approx"
+  },
+  {
+   "id": "knf-global-content-communications-specialist-m-f",
+   "title": "Global Content & Communications Specialist (m/f/d)",
+   "org": "KNF DAC GmbH",
+   "place": "Hamburg",
+   "cat": "comms",
+   "level": "open",
+   "contract": [
+    "unknown"
+   ],
+   "german": "unknown",
+   "english": "unknown",
+   "posted": "2026-12-29",
+   "link": "https://www.stepstone.de/stellenangebote--Global-Content-Communications-Specialist-m-f-d-Hamburg-KNF-DAC-GmbH--14906474-inline.html",
+   "source": "StepStone",
+   "added": "2026-12-30",
    "dateType": "approx"
   }
  ]
