@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "id": "sportfive-graphic-designer-corporate-marketing",
@@ -1263,26 +1263,6 @@
    "dateType": "approx"
   },
   {
-   "id": "kulturhaus-mitarbeiter-in-f-r-ffentlichkeitsarbe",
-   "title": "Mitarbeiter*in für Öffentlichkeitsarbeit",
-   "org": "Kulturhaus Eidelstedt e.V.",
-   "place": "Hamburg-Eidelstedt",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-08",
-   "link": "https://kulturhaus-eidelstedt.de/stellenausschreibung-oeffentlichkeitsarbeit_12-2026/",
-   "source": "Stadtkultur Hamburg",
-   "added": "2026-12-09",
-   "dateType": "posted",
-   "deadline": "2026-12-31",
-   "summary": "PR for a neighbourhood cultural centre. 25 h/week, permanent, from 1 Feb 2027."
-  },
-  {
    "id": "deutsches-ausstattungsassistenz",
    "title": "Ausstattungsassistenz",
    "org": "Deutsches SchauSpielHaus Hamburg",
@@ -1807,27 +1787,6 @@
    "added": "2026-12-13",
    "dateType": "approx",
    "summary": "Part time."
-  },
-  {
-   "id": "bergedorf-bille-stiftung-verst-rkung-im-stiftung",
-   "title": "Verstärkung im Stiftungsbüro (mind. 25 Std.)",
-   "org": "Bergedorf-Bille-Stiftung",
-   "place": "Hamburg-Bergedorf",
-   "cat": "culture",
-   "level": "open",
-   "contract": [
-    "part",
-    "fixed"
-   ],
-   "german": "required",
-   "english": "unknown",
-   "posted": "2026-12-14",
-   "link": "https://www.kultweet.de/stelle-oeffnen.php?anzeige=256259",
-   "source": "KULTweet",
-   "added": "2026-12-14",
-   "dateType": "seen",
-   "summary": "Foundation office, at least 25 h/week, fixed term.",
-   "deadline": "2026-12-31"
   },
   {
    "id": "oliver-teilzeit-content-creator",
